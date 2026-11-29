@@ -1,0 +1,4249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#003B71" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="UTSW PTO" />
+  <title>UTSW PTO Planner · Your Time Away Optimizer</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAMgUlEQVR42u3d99ccVR3H8fkTlJAiiFgQEUQlCv6AvVfSe2+E0FOxKx2SkPaQ3nulCYRsgYTQYlesBJEIGqKCYLCc4/E43r13787cmd3nmX2yO5+Zbz4/vH/NeSbzOt9zp+xcz7t4uh9vhu99ONzMoI9UmhVptu99NNycoI9Vui7SV33v4+G+FvQJ29fdPvmNSN80fcr2LbdPfzvSd0yfsX3X7bPXR7rB9LlwNwZ9vtJNkW72vS+EuyXoi5VujXSb730p3O1BX640N9I83/tKtPmmS2x3uPVbEGmhqb9tkduAxZGWmAbaOtwGVboz0lLfGxxuWdCQSssjrfC9oeFWBg2rtCrSat8bHm6NaYSKmIlZDOY4aGIm5hxjdkETMzHnHPOItRY0MROzAMwGNDETsxDMGjQxE7MUzCMd0MRMzDnHPHKdBU3MxCwAswFNzMQsBLMDmpiJOe+Ya6CJmZglYB65XoEmZmKWgnmUBk3MxCwEcxw0MRNzjjG7oImZmHOOedQGC5qYiVkAZgOamIlZCGYNmpiJWQrm0Q5oYibmnGMevdGCJmZiFoDZgCZmYhaC2QFNzMScd8w10MRMzBIwj96kQBMzMUvBPEaDJmZiFoI5DloW5iPH/5coKZgTH69UzC5oeZO5e6DzO5mbAy0Q85jNFrTMZUbzoPO9zEgOWihmA1rumrk50PlfMzcNWhpmDVrwBWBy0DIuAJsCLRHzWAe0vLsZiU+wkLsZiY9XKuaxWyxombfmmged71tzyUELxWxAy73P3Bzo/N9n7h5oQZgd0AIfmiQHLeOhSfOghWGugRb6BLBp0Dl/AtgcaIGYx25VoAU/zm4KtIDH2clBC8U8rgZa5rsZiU+wkHczEh+vVMwGdE4wrz/cdIlPcDf+7SzW1uPNA+YY6KxhzvIJPtlAh8sqZge0MMwE3ebjzSLmcduqoAViJugUjjdrmDVooZgJOqXjzRLm8THQcjATdIrHmxXMLmhZmAk65ePNAubx2y3oDNyaI+h8H28WMBvQMjETNOB40ZhroHP40IRlMDRmDToLj7OJQRZoFOYJOyxo8LsZxCAHNBKzAZ2BF42IQUZozDHQqLfmiEEIaDBmBzTyFVBiEAgagHnCzipo9PvMxCAMNAizBp2Fl/OJQRBoIOaJMdCgX5oQgxDQYMwuaODPpohBRmjME3dZ0ODfABKDMNAgzAZ0Bn7QSgyCQAMx10Cjv5xPDEJAgzFr0FnYBoIYZIFGYZ6024IG72lCDHJAIzEb0BnYoIcYZITGHAON2m2KGISABmN2QCO3TiMGgaABmCftqYJG7wNIDMJAgzBr0FnY1JIYBIEGYp4cAw3aoZUYhIAGY3ZB47Yb/s9/fSYgOObJd1nQ2L2ziUEiaABmAxq/ETwxSAMNwlwDDcRc+Vo+MUgCDcSsQYMxE7Qk0GDMUxzQGMwELQw0EvOUuy1oHGaCFgQajdmAxmKu7DZFDJJAAzE7oEGYK9ulEYMU0GDMNdBAzAQtFDQC85R7FGgwZoIWCBqF+VINGouZoIWBRmKOg04fc2WrYQkn8x3Fkqrov724T/WQaq//tuKDqgf8txbvV92nutc/s3iP6m7/LcW7VHtUu/0zijtlgEZjdkFjMOcV9DtL+/2zSo+oHlaQyyHQhSZB79Kgzyju8N9c3K7aptoqADQA86X3WtA4zJVN4PNyws4uPaYgH1Q9qjqgMO/XoM8qRUHvSwh6dwPQW/zTi5tVm/zTihtzCBqE2YDGYs4D6HeVnlCYH9egz46BtlO6WdB2uREGbabz6RHQpxU3qNbnBDQQswYNxuxdckdmT9A5pUMK81OqJxXkALWZ0gfqLDuKqkJtHZ0c9A7V9jqgA8xvKqxTrVWtyTBoMOapDmgM5iyCPqf0Q9UPVN9XmA9p0I2ndHQd3Rj0mTXQ7gVhZ8uNeqD7FFarVmUTNBLz1PssaBzmrIF+d+lHqgB0/Snd1Tq6u6Cjy43GmPsUVvq9CyuyBRqN2YDGYs4K6HNLP1WQf6L6sUbd1ZSuv+yIgt5bF3T9Oxzh5Uaj6Rxg7qMw9y4sVy1TLc0QaCBmBzQIs9dvQQYw/0yDPjcEuvMp3WjZ4d66qw86uMMRXBCG18/h5Ubn09mC7qVA9yrcmQHQYMw10EDMaNDnlZ5W/bxL1PWntLvssBeGzYEO1s+NLwa7xtyr0OH3LCzJDmgE5qnfU6DBmJGgzyv9otrTCnJ91GbpUX9KR5cd3f073PVzeLkRnc7uUiOMuZfC3FO3GA8ahfkyDRqLGQX6PaVfqX7ZEHWwnu5sSh9s+d8VvxhsNJ3DmDtqmHsWFvmnFhbiQCMxx0Gnj9nrtxCA+TeqX0dQJ1l6mCmd1t8ZTOeulxphzKcWFqjSv9iGY3ZBYzCnDfr80m91zaK2UzptJMF0bg5zpR6F+UDQAMyX3W9B4zB7/dMD/d7yYYX5mRrq8xOgtksP9B0EM52TYp6vMfcozFPNBYAGYTagsZjTBf1sCPUziVFn5cFF7wSYe0Qwn1K4PWXQQMwaNBiz139RSph/V82iPtwl6qy+M9E55nkO5lMKt+nSAQ3GPM0BjcGcBuj3lX+vek5Bfi6E+tlOUWf9zbbGmOdGMN+qe2PhlnRAIzFPe8CCxmFOB/TzVdQWdnRau6jz8v5xPcwGcoC5Atl0c/tBozEb0FjM7Qb9/vIfVEeqqJ9vMK0D1Hn7lUgcszuVK5BNN+naDxqI2QENwuwNWNxGzC9UM6gD2NFpbVDn9bd8UczhqWwhv6FwY7Ub2ggajLkGGoi5naAvKL+oEL8YQm2n9ZG60zqvoO2FX72pHIZsuj4d0AjM0x5UoMGY2wX6gvKfVH+s1gh2sAzJ+y+uo1O5HuQXjr1Wq62gUZgv16CxmNsFum/5aBV117ClfBfDXV7Uh9x20EjMcdDpY/YGLGkT6Jc06iSwpYBOArmtoNGYXdAYzO0A3bd8rNpLoSqwj8ZgS/t6UVeQ24kajvnyvRY0DrM3sPWgP1D+s66vLorbndrSQCfF3H7QAMwGNBZze0D/JZTFfSyC+6jYb8zhQYMwa9BgzN7Ajpb+p36w/LICXOmvoerjPtlBtxo1HPMVMdDpY2496FeqvVyrHm7pXwLFgAZjdkFjMLce9N9CvRIDbqc3QbcBNBrzFQ9Z0DjMrQZ9YfnVWi5uFzhBtxM0CLMBjcXsDepoIea/q16L9Gpd5ATdetRwzDXQQMzeoNZ9IOWi8vEq6noFyE+WL+qnDxqMWYMGY24t6NdDHY91YRU8QbcZNArzlfssaBzm1oL+R6TX65bo5Fw8PdNlFjQSswGNxdxK0B8q/7NhF+kMdIJuE2g05hhoAGZv0NIWgv5Xogi6XaDBmB3QIMze4FaC/neiCDoN0ADMVxaqoIGYWwm6lSeQoE8ENAizBg3GTNDSQAMxXxUDnT5mb/CybG6AIwB06v9naMwuaAxmghYEGo35qqIFjcOcVdDsRECDMBvQWMzeEIKWBRqIuQYaiNkbspwYxIAGY9agwZgJWiBoFOarSxY0DjNBCwONxGxAYzETtCDQaMwx0ADM3pAVxCAGNBizAxqE2RtK0DJBAzBfXa6CBmImaImgQZg1aDBmgpYGGoj5mhjo9DF7Q1cSgxjQYMwuaAxmghYEGo35moctaBxmgpYIGoTZgMZi9oZVWkUQxHzimGugwZgJWgpoMGYNOgOYiZqYW4L52kcsaDxmb9hq3xu+mkCIufuYDejsYLYRCjF3C3MMdAYwe8PX6AiGmJvG7IDOEGZvRBDx8G5GYszX7q+Czihmb8TaoJFrCepkfgKYBLMGnRPM3sh1kdb73qhwG4JGV9oYaZPvjQm3OWhspS2RtvreuGjbTONt290m7Ii00zTRtstt0u5Ie0yT92RjI/gsvJvRDObpGjQxE7MQzHHQxEzMOcbsgiZmYs455ukHLGhiJmYBmA1oYiZmIZg1aGImZimYZzigiZmYc455xqMWNDETswDMBjQxE7MQzA5oYibmvGOugSZmYpaAecZBBZqYiVkK5pkaNDETsxDMcdDETMw5xuyCJmZizjnmmY9Z0MRMzAIwG9DETMxCMGvQxEzMUjDPckATMzHnHPOsxy1oYiZmAZgNaGImZiGYHdDETMx5x1wDTczELAHzrCcUaGImZimYZ2vQxEzMQjDHQRMzMecYswuamIk555hnP2lBEzMxC8BsQBMzMQvBrEETMzFLwTzHAU3MxJxzzHOesqCJmZgFYDagiZmYhWCugSZmYpaAWYMmZmKWgvm6Q/7/AWQ21Ih2RiusAAAAAElFTkSuQmCC" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDAzQjcxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwNzdDOCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzOEJERjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzREMzk5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNiZykiLz4KICA8IS0tIENhbGVuZGFyIENhcmQgLS0+CiAgPHJlY3QgeD0iODgiIHk9IjEwNiIgd2lkdGg9IjMzNiIgaGVpZ2h0PSIzMDQiIHJ4PSI0MCIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjk2Ii8+CiAgPHBhdGggZD0iTTg4IDE0NkM4OCAxMjMuOSAxMDUuOSAxMDYgMTI4IDEwNkgzODRDNDA2LjEgMTA2IDQyNCAxMjMuOSA0MjQgMTQ2VjE5Mkg4OFYxNDZaIiBmaWxsPSIjMDA5RkRBIi8+CiAgPCEtLSBSaW5ncyAtLT4KICA8cmVjdCB4PSIxNjAiIHk9Ijc2IiB3aWR0aD0iMjgiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iI0UwRjJGRSIvPgogIDxyZWN0IHg9IjMyNCIgeT0iNzYiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjRTBGMkZFIi8+CiAgPCEtLSBHYXVnZSAvIENhcCBIb3Jpem9uIEFyYyAtLT4KICA8cGF0aCBkPSJNMTQ4IDMzMCBBMTA4IDEwOCAwIDAgMSAzNjQgMzMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xNDggMzMwIEExMDggMTA4IDAgMCAxIDMzNCAyNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNhY2NlbnQpIiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIFRleHQgLS0+CiAgPHRleHQgeD0iMjU2IiB5PSIzNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLCBCbGlua01hY1N5c3RlbUZvbnQsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwMDNCNzEiPlBUTzwvdGV4dD4KPC9zdmc+Cg==" />
+  <style>
+/* UTSW PTO Planner — Apple-native inspired responsive PWA stylesheet */
+
+:root {
+  --bg: #f2f5fa;
+  --surface: #ffffff;
+  --surface-subtle: #f7f9fc;
+  --surface-glass: rgba(255, 255, 255, 0.84);
+  --border: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --utsw-navy: #003b71;
+  --utsw-blue: #0077c8;
+  --utsw-sky: #009fda;
+  --accent: #0077c8;
+  --accent-soft: rgba(0, 119, 200, 0.1);
+
+  --green: #0d9468;
+  --green-soft: rgba(13, 148, 104, 0.12);
+  --amber: #d97706;
+  --amber-soft: rgba(217, 119, 6, 0.13);
+  --red: #dc2626;
+  --red-soft: rgba(220, 38, 38, 0.11);
+  --purple: #7c3aed;
+  --purple-soft: rgba(124, 58, 237, 0.11);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --surface: #131c2e;
+    --surface-subtle: #19243b;
+    --surface-glass: rgba(19, 28, 46, 0.85);
+    --border: rgba(226, 232, 240, 0.1);
+    --border-strong: rgba(226, 232, 240, 0.18);
+    --text: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.15);
+    --green: #34d399;
+    --green-soft: rgba(52, 211, 153, 0.15);
+    --amber: #fbbf24;
+    --amber-soft: rgba(251, 191, 36, 0.16);
+    --red: #f87171;
+    --red-soft: rgba(248, 113, 113, 0.16);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.16);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #131c2e;
+  --surface-subtle: #19243b;
+  --surface-glass: rgba(19, 28, 46, 0.85);
+  --border: rgba(226, 232, 240, 0.1);
+  --border-strong: rgba(226, 232, 240, 0.18);
+  --text: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.15);
+  --green: #34d399;
+  --green-soft: rgba(52, 211, 153, 0.15);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.16);
+  --red: #f87171;
+  --red-soft: rgba(248, 113, 113, 0.16);
+  --purple: #a78bfa;
+  --purple-soft: rgba(167, 139, 250, 0.16);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Top Header ── */
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--surface-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
+}
+
+.header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  box-shadow: var(--shadow-sm);
+}
+
+.brand-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.brand-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--surface-subtle);
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.nav-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  color: var(--text);
+}
+
+.nav-btn.active {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── Mobile Bottom Tab Bar ── */
+
+.mobile-tabs {
+  display: none;
+}
+
+@media (max-width: 820px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-tabs {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background: var(--surface-glass);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border-top: 1px solid var(--border);
+    padding: 6px 4px calc(8px + env(safe-area-inset-bottom));
+  }
+  .mobile-tab {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 10.5px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 2px;
+    cursor: pointer;
+  }
+  .mobile-tab .tab-ico {
+    font-size: 18px;
+    line-height: 1;
+  }
+  .mobile-tab.active {
+    color: var(--accent);
+  }
+  body {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ── Main Layout ── */
+
+.app-main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 20px 44px;
+}
+
+@media (max-width: 600px) {
+  .app-main {
+    padding: 14px 14px 28px;
+  }
+  .header-inner {
+    padding: 10px 14px;
+  }
+}
+
+.view {
+  display: none;
+  animation: fadeIn 0.18s ease;
+}
+
+.view.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Cards, Grids, Typography ── */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.card-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.card-sub {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin: 2px 0 0;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 980px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.spacer {
+  flex: 1;
+}
+
+/* ── Buttons & Pills ── */
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--surface-subtle);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--utsw-blue);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #0064aa;
+}
+
+.btn-success {
+  background: var(--green);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.btn-danger {
+  background: var(--red-soft);
+  border-color: transparent;
+  color: var(--red);
+}
+
+.btn-sm {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.btn-icon {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 10px;
+}
+
+.segmented {
+  display: inline-flex;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.seg-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.seg-btn.active {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: var(--shadow-sm);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge-blue { background: var(--accent-soft); color: var(--accent); }
+.badge-green { background: var(--green-soft); color: var(--green); }
+.badge-amber { background: var(--amber-soft); color: var(--amber); }
+.badge-red { background: var(--red-soft); color: var(--red); }
+.badge-purple { background: var(--purple-soft); color: var(--purple); }
+
+/* ── Alert Banner ── */
+
+.alert-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid;
+}
+
+.alert-banner.danger {
+  background: var(--red-soft);
+  border-color: rgba(220, 38, 38, 0.25);
+}
+
+.alert-banner.warning {
+  background: var(--amber-soft);
+  border-color: rgba(217, 119, 6, 0.25);
+}
+
+.alert-banner.safe {
+  background: var(--green-soft);
+  border-color: rgba(13, 148, 104, 0.25);
+}
+
+.alert-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.alert-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* ── KPI Metric Cards ── */
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.kpi-value {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin-top: 6px;
+}
+
+.kpi-unit {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-left: 3px;
+}
+
+.kpi-meta {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.progress-track {
+  height: 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* ── Leave Banks Mini-Strip ── */
+
+.bank-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.bank-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.bank-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  display: inline-block;
+  margin-right: 7px;
+}
+
+/* ── Trajectory SVG Chart ── */
+
+.chart-wrap {
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.chart-svg {
+  width: 100%;
+  min-width: 600px;
+  height: auto;
+  display: block;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-swatch {
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.chart-tooltip {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ── Tables ── */
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table.ledger {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+table.ledger th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+table.ledger td {
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+table.ledger tr.row-clipped {
+  background: var(--red-soft);
+}
+
+table.ledger tr.row-fy-bump td:first-child {
+  border-left: 3px solid var(--accent);
+}
+
+.text-right { text-align: right !important; }
+.text-red { color: var(--red); font-weight: 700; }
+.text-green { color: var(--green); font-weight: 700; }
+.text-amber { color: var(--amber); font-weight: 700; }
+.text-muted { color: var(--text-muted); }
+
+/* ── Vacation Strategist Cards ── */
+
+.trip-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.trip-card.scheduled {
+  border-color: var(--green);
+  background: linear-gradient(180deg, var(--green-soft), var(--surface) 45%);
+}
+
+.trip-card.cap-rescue {
+  border-color: var(--amber);
+}
+
+.trip-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.trip-dates {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.trip-note {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.trip-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ── Calendar Grid ── */
+
+.cal-grid-wrap {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .cal-grid-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .cal-grid-wrap { grid-template-columns: 1fr; }
+}
+
+.cal-month {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cal-month-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.cal-month-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cal-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.cal-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.cal-cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+  transition: all 0.12s ease;
+}
+
+.cal-cell.empty {
+  pointer-events: none;
+}
+
+.cal-cell.weekend {
+  color: var(--text-muted);
+  opacity: 0.45;
+  cursor: default;
+}
+
+.cal-cell.workday:hover {
+  background: var(--surface-subtle);
+  border-color: var(--border-strong);
+}
+
+.cal-cell.holiday {
+  background: var(--amber-soft);
+  color: var(--amber);
+  cursor: default;
+}
+
+.cal-cell.approved {
+  background: var(--green);
+  color: #ffffff;
+}
+
+.cal-cell.planned {
+  background: var(--utsw-blue);
+  color: #ffffff;
+}
+
+.cal-cell.today {
+  box-shadow: inset 0 0 0 2px var(--utsw-sky);
+}
+
+.cal-cell .dot-cap {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.cal-cell .cell-sub {
+  font-size: 8.5px;
+  line-height: 1;
+  opacity: 0.85;
+  margin-top: 1px;
+}
+
+/* ── Forms & Inputs ── */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .form-grid { grid-template-columns: 1fr; }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.field input,
+.field select,
+.field textarea {
+  font: inherit;
+  font-size: 14px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  color: var(--text);
+  outline: none;
+  width: 100%;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* ── Snagit Dropzone ── */
+
+.dropzone {
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 26px 18px;
+  text-align: center;
+  background: var(--surface-subtle);
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.dropzone:hover,
+.dropzone.dragover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ocr-progress {
+  margin-top: 12px;
+  display: none;
+}
+
+.ocr-progress.visible {
+  display: block;
+}
+
+.detected-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.detected-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+/* ── Toast Notification ── */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(20px);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.22s ease;
+  z-index: 100;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (max-width: 820px) {
+  .toast {
+    bottom: calc(82px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ── Print Styles ── */
+
+@media print {
+  .app-header,
+  .mobile-tabs,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+  .view {
+    display: none !important;
+  }
+  #view-dashboard {
+    display: block !important;
+  }
+  .chart-svg {
+    min-width: 0 !important;
+  }
+}
+
+</style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDAzQjcxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwNzdDOCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzOEJERjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzREMzk5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNiZykiLz4KICA8IS0tIENhbGVuZGFyIENhcmQgLS0+CiAgPHJlY3QgeD0iODgiIHk9IjEwNiIgd2lkdGg9IjMzNiIgaGVpZ2h0PSIzMDQiIHJ4PSI0MCIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjk2Ii8+CiAgPHBhdGggZD0iTTg4IDE0NkM4OCAxMjMuOSAxMDUuOSAxMDYgMTI4IDEwNkgzODRDNDA2LjEgMTA2IDQyNCAxMjMuOSA0MjQgMTQ2VjE5Mkg4OFYxNDZaIiBmaWxsPSIjMDA5RkRBIi8+CiAgPCEtLSBSaW5ncyAtLT4KICA8cmVjdCB4PSIxNjAiIHk9Ijc2IiB3aWR0aD0iMjgiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iI0UwRjJGRSIvPgogIDxyZWN0IHg9IjMyNCIgeT0iNzYiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjRTBGMkZFIi8+CiAgPCEtLSBHYXVnZSAvIENhcCBIb3Jpem9uIEFyYyAtLT4KICA8cGF0aCBkPSJNMTQ4IDMzMCBBMTA4IDEwOCAwIDAgMSAzNjQgMzMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNFMkU4RjAiIHN0cm9rZS13aWR0aD0iMjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xNDggMzMwIEExMDggMTA4IDAgMCAxIDMzNCAyNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNhY2NlbnQpIiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8IS0tIFRleHQgLS0+CiAgPHRleHQgeD0iMjU2IiB5PSIzNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSItYXBwbGUtc3lzdGVtLCBCbGlua01hY1N5c3RlbUZvbnQsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwMDNCNzEiPlBUTzwvdGV4dD4KPC9zdmc+Cg==" alt="UTSW PTO Planner" class="brand-icon" />
+        <div>
+          <div class="brand-title">UTSW PTO Planner</div>
+          <div class="brand-sub" id="header-subtitle">Your Time Away · Loading...</div>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+        <button class="nav-btn" data-tab="strategist">Vacation Strategist</button>
+        <button class="nav-btn" data-tab="calendar">Calendar</button>
+        <button class="nav-btn" data-tab="retirement">Retirement</button>
+        <button class="nav-btn" data-tab="sync">Import &amp; Sync</button>
+      </nav>
+
+      <div class="header-actions no-print">
+        <button class="btn btn-sm" id="btn-ics-top" title="Download Apple Calendar Cap Alerts (.ics)">📅 Cap Alerts</button>
+        <button class="btn btn-icon" id="btn-theme" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- ═══════════════ VIEW 1: DASHBOARD ═══════════════ -->
+    <section id="view-dashboard" class="view active">
+      <div class="stack">
+        <!-- Dynamic Cap Warning Banner -->
+        <div id="dash-alert"></div>
+
+        <!-- Period Controls -->
+        <div class="row">
+          <div class="segmented" id="period-switcher" role="tablist" aria-label="Accrual Period">
+            <button class="seg-btn active" data-period="restOfFY">Rest of FY27</button>
+            <button class="seg-btn" data-period="nextCalYear">Calendar 2027</button>
+            <button class="seg-btn" data-period="next12Months">Next 12 Mo</button>
+            <button class="seg-btn" data-period="restOfCalYear">Rest of 2026</button>
+          </div>
+          <div class="spacer"></div>
+          <label class="row" style="font-size:13px;font-weight:600;color:var(--text-secondary);cursor:pointer;">
+            <input type="checkbox" id="toggle-include-planned" checked />
+            Include Planned Trips
+          </label>
+          <button class="btn btn-sm no-print" id="btn-print-dash">🖨️ Print / PDF</button>
+        </div>
+
+        <!-- 4 Hero KPI Cards -->
+        <div class="grid-4" id="dash-kpis"></div>
+
+        <!-- Trajectory Chart Card -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">18-Month PTO Balance &amp; 135% Cap Trajectory</h2>
+              <p class="card-sub">Monthly accruals post on the 1st. Dashed line shows your 135% cap (steps up each September).</p>
+            </div>
+            <div class="row">
+              <span class="badge badge-blue" id="chart-yos-badge">16 YOS · 18.67h/mo</span>
+            </div>
+          </div>
+          <div class="chart-wrap" id="dash-chart"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="legend-swatch" style="background:var(--utsw-blue);height:4px;"></span>Projected PTO</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:var(--amber);border-top:2px dashed var(--amber);height:0;"></span>135% Cap Ceiling</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:var(--red);width:8px;height:8px;border-radius:50%;"></span>Cap Collision (Hours Lost)</span>
+          </div>
+          <div class="chart-tooltip" id="chart-tooltip">
+            <span>Tap or hover any month on the chart to inspect exact balances and cap headroom.</span>
+          </div>
+        </div>
+
+        <!-- Leave Banks & Month-by-Month Ledger -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">All 4 UTSW Leave Banks</h2>
+                <p class="card-sub" id="banks-as-of">As of snapshot date</p>
+              </div>
+              <button class="btn btn-sm no-print" data-jump="sync">Update Balances</button>
+            </div>
+            <div id="dash-banks"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Upcoming Scheduled Leave</h2>
+                <p class="card-sub">Floating Holiday deducts first, then Current PTO.</p>
+              </div>
+              <button class="btn btn-sm no-print" data-jump="calendar">Edit Dates</button>
+            </div>
+            <div id="dash-upcoming"></div>
+          </div>
+        </div>
+
+        <!-- Month-by-Month Accrual Ledger -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Month-by-Month Accrual &amp; Cap Ledger</h2>
+              <p class="card-sub">Red rows indicate monthly accruals clipped by the 135% PTO cap. Blue left border marks September Fiscal Year / YOS tier bump.</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="ledger">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th class="text-right">Start PTO</th>
+                  <th class="text-right">Accrued</th>
+                  <th class="text-right">Lost (Cap)</th>
+                  <th class="text-right">Float Used</th>
+                  <th class="text-right">PTO Used</th>
+                  <th class="text-right">End PTO</th>
+                  <th class="text-right">135% Cap</th>
+                  <th class="text-right">Headroom</th>
+                </tr>
+              </thead>
+              <tbody id="dash-ledger-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ VIEW 2: VACATION STRATEGIST ═══════════════ -->
+    <section id="view-strategist" class="view">
+      <div class="stack">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Strategic Holiday-Bridge Vacation Finder</h2>
+              <p class="card-sub">Maximize consecutive days off by pairing UTSW’s 9 paid holidays with minimal PTO — while rescuing hours from the 135% cap.</p>
+            </div>
+            <div class="row">
+              <div class="segmented" id="strat-year-switcher">
+                <button class="seg-btn active" data-year="2027">2027</button>
+                <button class="seg-btn" data-year="2028">2028</button>
+                <button class="seg-btn" data-year="2029">2029</button>
+              </div>
+              <div class="segmented" id="strat-cat-switcher">
+                <button class="seg-btn active" data-cat="all">All</button>
+                <button class="seg-btn" data-cat="mega">9–10d Breaks</button>
+                <button class="seg-btn" data-cat="weekend">4–5d Weekends</button>
+              </div>
+            </div>
+          </div>
+          <div id="strat-summary-banner"></div>
+        </div>
+
+        <div class="grid-3" id="strat-cards"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ VIEW 3: INTERACTIVE CALENDAR ═══════════════ -->
+    <section id="view-calendar" class="view">
+      <div class="stack">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Interactive Leave Calendar</h2>
+              <p class="card-sub">Tap any workday to toggle a <strong>Planned</strong> 8h day off. Tap again to mark <strong>Approved</strong> (myTime), or tap a third time to remove.</p>
+            </div>
+            <div class="row">
+              <div class="segmented" id="cal-year-switcher">
+                <button class="seg-btn active" data-calyear="2026-2027">Late 2026 &amp; 2027</button>
+                <button class="seg-btn" data-calyear="2028">2028</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Add Multi-Day Trip Form -->
+          <form id="form-add-range" class="row" style="margin-bottom:12px;">
+            <div class="field" style="min-width:140px;">
+              <label for="range-start">Start Date</label>
+              <input type="date" id="range-start" required />
+            </div>
+            <div class="field" style="min-width:140px;">
+              <label for="range-end">End Date</label>
+              <input type="date" id="range-end" required />
+            </div>
+            <div class="field" style="min-width:120px;">
+              <label for="range-status">Status</label>
+              <select id="range-status">
+                <option value="planned">Planned (Draft)</option>
+                <option value="approved">Approved (myTime)</option>
+              </select>
+            </div>
+            <div class="field" style="min-width:150px;flex:1;">
+              <label for="range-label">Trip Name (Optional)</label>
+              <input type="text" id="range-label" placeholder="e.g. Spring Break" />
+            </div>
+            <div class="field" style="align-self:flex-end;">
+              <button type="submit" class="btn btn-primary">+ Add Trip</button>
+            </div>
+          </form>
+
+          <div class="row" style="font-size:12px;color:var(--text-secondary);">
+            <span class="badge badge-green">Green = Approved (myTime)</span>
+            <span class="badge badge-blue">Blue = Planned (Draft)</span>
+            <span class="badge badge-amber">Gold = UTSW Paid Holiday</span>
+            <span class="badge badge-red">Red Dot on 1st = Cap Hit</span>
+            <div class="spacer"></div>
+            <button class="btn btn-sm btn-danger" id="btn-clear-planned">Clear All Planned Drafts</button>
+          </div>
+        </div>
+
+        <div class="cal-grid-wrap" id="cal-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ VIEW 4: RETIREMENT OPTIMIZER ═══════════════ -->
+    <section id="view-retirement" class="view">
+      <div class="stack">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Retirement &amp; Separation Payout Optimizer</h2>
+              <p class="card-sub">Explore how to absorb Floating Holidays and excess PTO above the separation cap (340 hrs at 15–19 YOS; 388 hrs at 20+ YOS).</p>
+            </div>
+          </div>
+
+          <div class="row" style="margin-bottom:14px;">
+            <div class="field" style="max-width:220px;">
+              <label for="ret-date">Hypothetical Last Day Worked</label>
+              <input type="date" id="ret-date" value="2028-08-31" />
+            </div>
+            <div class="row" style="align-self:flex-end;">
+              <button class="btn btn-sm ret-preset" data-retdate="2027-12-31">End of 2027</button>
+              <button class="btn btn-sm ret-preset" data-retdate="2028-08-31">Aug 2028 (FY28)</button>
+              <button class="btn btn-sm ret-preset" data-retdate="2029-08-31">Aug 2029 (FY29)</button>
+              <button class="btn btn-sm ret-preset" data-retdate="2030-09-30">Sept 2030 (FY31)</button>
+            </div>
+          </div>
+
+          <div id="ret-output"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ VIEW 5: IMPORT & APPLE SYNC ═══════════════ -->
+    <section id="view-sync" class="view">
+      <div class="stack">
+        <!-- Quick Balance Snapshot Form -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">1. Update Current Balances from myTime</h2>
+              <p class="card-sub">Enter your latest snapshot from UTSW myTime. All scheduled days strictly after the Snapshot Date are simulated automatically.</p>
+            </div>
+          </div>
+          <form id="form-snapshot">
+            <div class="form-grid">
+              <div class="field">
+                <label for="inp-asof">Snapshot "As Of" Date</label>
+                <input type="date" id="inp-asof" required />
+              </div>
+              <div class="field">
+                <label for="inp-floating">Current Floating Holiday (hrs)</label>
+                <input type="number" step="0.01" min="0" id="inp-floating" required />
+              </div>
+              <div class="field">
+                <label for="inp-pto">Current PTO Balance (hrs)</label>
+                <input type="number" step="0.01" min="0" id="inp-pto" required />
+              </div>
+              <div class="field">
+                <label for="inp-prior-vac">Prior Vacation Leave Bank (hrs)</label>
+                <input type="number" step="0.01" min="0" id="inp-prior-vac" required />
+              </div>
+              <div class="field">
+                <label for="inp-prior-sick">Prior Sick Leave Bank (hrs)</label>
+                <input type="number" step="0.01" min="0" id="inp-prior-sick" required />
+              </div>
+              <div class="field">
+                <label for="inp-hire">UTSW Start Date (for YOS Tiers)</label>
+                <input type="date" id="inp-hire" required />
+              </div>
+              <div class="field">
+                <label for="inp-ret-plan">Retirement Plan</label>
+                <select id="inp-ret-plan">
+                  <option value="ORP">ORP (Optional Retirement Program)</option>
+                  <option value="TRS">TRS (Teacher Retirement System)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inp-float-roll">Sept 1 Floating Holiday Reset</label>
+                <select id="inp-float-roll">
+                  <option value="false">Reset to 24 hrs every Sept 1 (Use-it-or-lose-it)</option>
+                  <option value="true">Add +24 hrs every Sept 1 (Rollover)</option>
+                </select>
+              </div>
+            </div>
+            <div class="row" style="margin-top:14px;">
+              <button type="submit" class="btn btn-primary">Save Balances &amp; Recalculate</button>
+              <button type="button" class="btn btn-sm" id="btn-reset-defaults">Reset to Blank</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Snagit Rolling Screenshot Importer -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">2. Import Snagit Rolling Screenshot from myTime</h2>
+              <p class="card-sub">Drop or select a tall Snagit PNG/JPG capture of your myTime calendar (or accruals). Processed 100% locally on your device.</p>
+            </div>
+          </div>
+
+          <div class="row" style="margin-bottom:10px;">
+            <div class="field" style="max-width:160px;">
+              <label for="ocr-start-year">Starting Year in Image</label>
+              <input type="number" id="ocr-start-year" value="2026" min="2025" max="2035" />
+            </div>
+            <div class="field" style="flex:1;">
+              <label>Upload Snagit Capture</label>
+              <div class="dropzone" id="snagit-dropzone" tabindex="0">
+                <strong>Drop Snagit rolling screenshot here</strong> or tap to choose from Photos / Finder
+                <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Automatically slices tall rolling captures into crisp overlapping bands for accurate OCR.</div>
+                <input type="file" id="snagit-file-input" accept="image/*" hidden />
+              </div>
+            </div>
+          </div>
+
+          <div class="ocr-progress" id="ocr-progress">
+            <div class="row" style="justify-content:space-between;font-size:12.5px;font-weight:600;">
+              <span id="ocr-status-text">Preparing...</span>
+              <span class="num" id="ocr-pct-text">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="ocr-bar" style="width:0%;background:var(--utsw-blue);"></div>
+            </div>
+          </div>
+
+          <!-- Detected review area -->
+          <div id="ocr-review" style="display:none;margin-top:14px;"></div>
+
+          <details style="margin-top:14px;">
+            <summary style="font-size:13px;font-weight:600;color:var(--accent);cursor:pointer;">Or paste copied text from myTime (works offline)</summary>
+            <div class="stack" style="margin-top:10px;">
+              <div class="field">
+                <textarea id="paste-mytime-text" rows="5" placeholder="Paste schedule or accrual text copied from myTime..."></textarea>
+              </div>
+              <div class="row">
+                <button type="button" class="btn btn-sm btn-primary" id="btn-parse-text">Parse Pasted Text</button>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- Apple Ecosystem Sync & Alerts -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">3. Apple Devices Sync &amp; Native Alerts</h2>
+              <p class="card-sub">Keep Mac, iPhone, and iPad in sync with zero accounts — and add cap warnings straight to Apple Calendar.</p>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div class="card" style="background:var(--surface-subtle);">
+              <div class="card-title" style="font-size:14px;">📅 Apple Calendar Cap Alerts</div>
+              <p class="card-sub" style="margin:6px 0 12px;">Downloads a <code>.ics</code> file with 45-day &amp; 14-day alerts before every cap collision, plus Sept 1 Floating Holiday resets. Syncs via iCloud Calendar.</p>
+              <button class="btn btn-primary btn-sm" id="btn-ics-sync">Download Cap Alerts (.ics)</button>
+            </div>
+
+            <div class="card" style="background:var(--surface-subtle);">
+              <div class="card-title" style="font-size:14px;">📲 AirDrop / iMessage Sync Link</div>
+              <p class="card-sub" style="margin:6px 0 12px;">Encodes your exact balances &amp; trips into a private URL. Copy and AirDrop or text it to your iPhone/iPad — opening it syncs instantly.</p>
+              <button class="btn btn-sm" id="btn-copy-sync-link">Copy Sync Link</button>
+            </div>
+
+            <div class="card" style="background:var(--surface-subtle);">
+              <div class="card-title" style="font-size:14px;">☁️ iCloud Drive JSON Backup</div>
+              <p class="card-sub" style="margin:6px 0 12px;">Save a lightweight backup file to iCloud Drive and import it from any Apple device anytime.</p>
+              <div class="row">
+                <button class="btn btn-sm" id="btn-export-json">Export JSON</button>
+                <button class="btn btn-sm" id="btn-import-json">Import JSON</button>
+                <input type="file" id="json-file-input" accept=".json,application/json" hidden />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Tab Bar (iPhone / narrow iPad) -->
+  <nav class="mobile-tabs no-print" aria-label="Mobile Navigation">
+    <button class="mobile-tab active" data-tab="dashboard"><span class="tab-ico">📊</span><span>Dashboard</span></button>
+    <button class="mobile-tab" data-tab="strategist"><span class="tab-ico">✈️</span><span>Strategist</span></button>
+    <button class="mobile-tab" data-tab="calendar"><span class="tab-ico">🗓️</span><span>Calendar</span></button>
+    <button class="mobile-tab" data-tab="retirement"><span class="tab-ico">🌅</span><span>Retire</span></button>
+    <button class="mobile-tab" data-tab="sync"><span class="tab-ico">⚙️</span><span>Sync</span></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+(function(){
+"use strict";
+// ===== policy.js =====
+/**
+ * UTSW "Your Time Away" Policy Rules, YOS Table, and Observed Holiday Engine
+ * All dates use timezone-safe YYYY-MM-DD strings and UTC noon Date math to avoid DST/TZ drift.
+ */
+
+const UTSW_POLICY_TABLE = [
+  { minYos: 0,  maxYos: 0,  annualPto: 160, maxCap: 216, separationCap: 180 },
+  { minYos: 1,  maxYos: 1,  annualPto: 164, maxCap: 221, separationCap: 180 },
+  { minYos: 2,  maxYos: 2,  annualPto: 168, maxCap: 227, separationCap: 244 },
+  { minYos: 3,  maxYos: 3,  annualPto: 172, maxCap: 232, separationCap: 244 },
+  { minYos: 4,  maxYos: 4,  annualPto: 176, maxCap: 238, separationCap: 244 },
+  { minYos: 5,  maxYos: 5,  annualPto: 180, maxCap: 243, separationCap: 268 },
+  { minYos: 6,  maxYos: 6,  annualPto: 184, maxCap: 248, separationCap: 268 },
+  { minYos: 7,  maxYos: 7,  annualPto: 188, maxCap: 254, separationCap: 268 },
+  { minYos: 8,  maxYos: 8,  annualPto: 192, maxCap: 259, separationCap: 268 },
+  { minYos: 9,  maxYos: 9,  annualPto: 196, maxCap: 265, separationCap: 268 },
+  { minYos: 10, maxYos: 10, annualPto: 200, maxCap: 270, separationCap: 292 },
+  { minYos: 11, maxYos: 11, annualPto: 204, maxCap: 275, separationCap: 292 },
+  { minYos: 12, maxYos: 12, annualPto: 208, maxCap: 281, separationCap: 292 },
+  { minYos: 13, maxYos: 13, annualPto: 212, maxCap: 286, separationCap: 292 },
+  { minYos: 14, maxYos: 14, annualPto: 216, maxCap: 292, separationCap: 292 },
+  { minYos: 15, maxYos: 15, annualPto: 220, maxCap: 297, separationCap: 340 },
+  { minYos: 16, maxYos: 16, annualPto: 224, maxCap: 302, separationCap: 340 },
+  { minYos: 17, maxYos: 17, annualPto: 228, maxCap: 308, separationCap: 340 },
+  { minYos: 18, maxYos: 18, annualPto: 232, maxCap: 313, separationCap: 340 },
+  { minYos: 19, maxYos: 19, annualPto: 236, maxCap: 319, separationCap: 340 },
+  { minYos: 20, maxYos: 24, annualPto: 240, maxCap: 324, separationCap: 388 },
+  { minYos: 25, maxYos: 29, annualPto: 240, maxCap: 324, separationCap: 436 },
+  { minYos: 30, maxYos: 34, annualPto: 240, maxCap: 324, separationCap: 484 },
+  { minYos: 35, maxYos: 99, annualPto: 240, maxCap: 324, separationCap: 532 },
+];
+
+const FLOATING_HOLIDAY_ANNUAL_HOURS = 24;
+const HOURS_PER_DAY = 8;
+
+// ── Timezone-safe YYYY-MM-DD helpers ──
+
+function parseISO(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+}
+
+function toISO(date) {
+  const y = date.getUTCFullYear();
+  const m = String(date.getUTCMonth() + 1).padStart(2, '0');
+  const d = String(date.getUTCDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function todayISO() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, '0');
+  const d = String(now.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function addDays(iso, days) {
+  const dt = parseISO(iso);
+  dt.setUTCDate(dt.getUTCDate() + days);
+  return toISO(dt);
+}
+
+function addMonths(iso, months) {
+  const dt = parseISO(iso);
+  const y = dt.getUTCFullYear();
+  const m = dt.getUTCMonth() + months;
+  const d = dt.getUTCDate();
+  const result = new Date(Date.UTC(y, m, 1, 12, 0, 0));
+  const lastDay = new Date(Date.UTC(result.getUTCFullYear(), result.getUTCMonth() + 1, 0, 12, 0, 0)).getUTCDate();
+  result.setUTCDate(Math.min(d, lastDay));
+  return toISO(result);
+}
+
+function diffDays(startISO, endISO) {
+  const a = parseISO(startISO);
+  const b = parseISO(endISO);
+  return Math.round((b.getTime() - a.getTime()) / 86400000);
+}
+
+function dayOfWeek(iso) {
+  return parseISO(iso).getUTCDay(); // 0=Sun .. 6=Sat
+}
+
+function isWeekend(iso) {
+  const dow = dayOfWeek(iso);
+  return dow === 0 || dow === 6;
+}
+
+function formatShortDate(iso) {
+  const dt = parseISO(iso);
+  return dt.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
+function formatFullDate(iso) {
+  const dt = parseISO(iso);
+  return dt.toLocaleDateString('en-US', {
+    weekday: 'short',
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
+function formatMonthYear(iso) {
+  const dt = parseISO(iso);
+  return dt.toLocaleDateString('en-US', {
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
+function monthKey(iso) {
+  return iso.slice(0, 7); // YYYY-MM
+}
+
+// ── Years of Service & Policy Tier Lookup ──
+
+/**
+ * Completed years of state service on a given YYYY-MM-DD date.
+ */
+function getCompletedYearsOfService(dateISO, hireDateISO, priorStateMonths = 0) {
+  const d = parseISO(dateISO);
+  const h = parseISO(hireDateISO);
+  let totalMonths =
+    (d.getUTCFullYear() - h.getUTCFullYear()) * 12 +
+    (d.getUTCMonth() - h.getUTCMonth());
+  if (d.getUTCDate() < h.getUTCDate()) {
+    totalMonths -= 1;
+  }
+  totalMonths += Number(priorStateMonths) || 0;
+  return Math.max(0, Math.floor(totalMonths / 12));
+}
+
+function getPolicyForDate(dateISO, hireDateISO, fte = 1.0, priorStateMonths = 0) {
+  const yos = getCompletedYearsOfService(dateISO, hireDateISO, priorStateMonths);
+  const row =
+    UTSW_POLICY_TABLE.find((r) => yos >= r.minYos && yos <= r.maxYos) ||
+    UTSW_POLICY_TABLE[UTSW_POLICY_TABLE.length - 1];
+  const scale = Math.max(0.5, Math.min(1.0, Number(fte) || 1.0));
+  const annualPto = row.annualPto * scale;
+  const maxCap = Math.round(row.maxCap * scale * 100) / 100;
+  const monthlyAccrual = annualPto / 12;
+  const separationCap = row.separationCap * scale;
+  const floatingAnnual = FLOATING_HOLIDAY_ANNUAL_HOURS * scale;
+
+  return {
+    yos,
+    annualPto,
+    monthlyAccrual,
+    maxCap,
+    separationCap,
+    floatingAnnual,
+  };
+}
+
+// ── UTSW 9 Set Holidays + Observed Rule ──
+
+function observedDate(year, month1Based, day) {
+  const iso = `${year}-${String(month1Based).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  const dow = dayOfWeek(iso);
+  if (dow === 6) return { iso: addDays(iso, -1), observed: true }; // Sat -> Fri
+  if (dow === 0) return { iso: addDays(iso, 1), observed: true };  // Sun -> Mon
+  return { iso, observed: false };
+}
+
+function nthWeekdayOfMonth(year, month1Based, weekday, n) {
+  const first = `${year}-${String(month1Based).padStart(2, '0')}-01`;
+  const firstDow = dayOfWeek(first);
+  const offset = (weekday - firstDow + 7) % 7;
+  return addDays(first, offset + (n - 1) * 7);
+}
+
+function lastWeekdayOfMonth(year, month1Based, weekday) {
+  const lastDay = new Date(Date.UTC(year, month1Based, 0, 12, 0, 0));
+  const lastISO = toISO(lastDay);
+  const lastDow = dayOfWeek(lastISO);
+  const offset = (lastDow - weekday + 7) % 7;
+  return addDays(lastISO, -offset);
+}
+
+const holidayYearCache = new Map();
+
+/**
+ * Returns an array of UTSW observed holiday objects occurring in calendar year `year`.
+ */
+function getUtswHolidaysForYear(year) {
+  if (holidayYearCache.has(year)) return holidayYearCache.get(year);
+
+  const list = [];
+
+  // 1. New Year's Day (this year, unless Jan 1 was Sat and observed Dec 31 of prior year)
+  const nyd = observedDate(year, 1, 1);
+  if (nyd.iso.startsWith(`${year}-`)) {
+    list.push({
+      date: nyd.iso,
+      name: nyd.observed ? "New Year's Day (Observed)" : "New Year's Day",
+      shortName: "New Year's",
+    });
+  }
+
+  // 2. MLK Jr. Day (3rd Mon Jan)
+  list.push({
+    date: nthWeekdayOfMonth(year, 1, 1, 3),
+    name: 'Martin Luther King Jr. Day',
+    shortName: 'MLK Day',
+  });
+
+  // 3. Memorial Day (Last Mon May)
+  list.push({
+    date: lastWeekdayOfMonth(year, 5, 1),
+    name: 'Memorial Day',
+    shortName: 'Memorial Day',
+  });
+
+  // 4. Juneteenth-Emancipation Day (Jun 19)
+  const jt = observedDate(year, 6, 19);
+  list.push({
+    date: jt.iso,
+    name: jt.observed ? 'Juneteenth (Observed)' : 'Juneteenth',
+    shortName: 'Juneteenth',
+  });
+
+  // 5. Independence Day (Jul 4)
+  const ind = observedDate(year, 7, 4);
+  list.push({
+    date: ind.iso,
+    name: ind.observed ? 'Independence Day (Observed)' : 'Independence Day',
+    shortName: 'July 4th',
+  });
+
+  // 6. Labor Day (1st Mon Sep)
+  list.push({
+    date: nthWeekdayOfMonth(year, 9, 1, 1),
+    name: 'Labor Day',
+    shortName: 'Labor Day',
+  });
+
+  // 7 & 8. Thanksgiving (4th Thu Nov) + Friday following Thanksgiving
+  const thx = nthWeekdayOfMonth(year, 11, 4, 4);
+  list.push({
+    date: thx,
+    name: 'Thanksgiving Day',
+    shortName: 'Thanksgiving',
+  });
+  list.push({
+    date: addDays(thx, 1),
+    name: 'Friday After Thanksgiving',
+    shortName: 'Day After Thx',
+  });
+
+  // 9. Christmas Day (Dec 25)
+  const xmas = observedDate(year, 12, 25);
+  list.push({
+    date: xmas.iso,
+    name: xmas.observed ? 'Christmas Day (Observed)' : 'Christmas Day',
+    shortName: 'Christmas',
+  });
+
+  // Edge case: Next year's Jan 1 falls on Saturday -> observed Fri Dec 31 of this year
+  const nextNyd = observedDate(year + 1, 1, 1);
+  if (nextNyd.iso.startsWith(`${year}-`)) {
+    list.push({
+      date: nextNyd.iso,
+      name: `New Year's Day ${year + 1} (Observed)`,
+      shortName: "New Year's (Obs)",
+    });
+  }
+
+  list.sort((a, b) => a.date.localeCompare(b.date));
+  holidayYearCache.set(year, list);
+  return list;
+}
+
+/**
+ * Returns a Map<YYYY-MM-DD, holidayObj> spanning startYear..endYear.
+ */
+function getHolidayMap(startYear, endYear) {
+  const map = new Map();
+  for (let y = startYear; y <= endYear; y++) {
+    for (const h of getUtswHolidaysForYear(y)) {
+      map.set(h.date, h);
+    }
+  }
+  return map;
+}
+
+function isWorkday(iso, holidayMap) {
+  return !isWeekend(iso) && !holidayMap.has(iso);
+}
+
+/**
+ * Next fiscal year boundary (UTSW fiscal year starts Sep 1).
+ * For e.g. 2026-11-29 -> FY27 runs 2026-09-01 to 2027-08-31.
+ */
+function getFiscalYearInfo(dateISO) {
+  const d = parseISO(dateISO);
+  const y = d.getUTCFullYear();
+  const m = d.getUTCMonth() + 1; // 1..12
+  const fyYear = m >= 9 ? y + 1 : y;
+  return {
+    fyLabel: `FY${String(fyYear).slice(-2)}`,
+    fyNumber: fyYear,
+    startISO: `${fyYear - 1}-09-01`,
+    endISO: `${fyYear}-08-31`,
+  };
+}
+
+// ===== engine.js =====
+/**
+ * Day-by-Day Chronological Accrual & Cap Simulation Engine for UTSW "Your Time Away"
+ */
+
+function round2(n) {
+  return Math.round((n + Number.EPSILON) * 100) / 100;
+}
+
+/**
+ * Clean generic initial state (zero personal data stored in code).
+ * Import your private JSON backup or enter balances in the Import & Sync tab.
+ */
+function createDefaultState() {
+  return {
+    version: 1,
+    settings: {
+      hireDate: '2020-09-01',
+      priorStateMonths: 0,
+      fte: 1.0,
+      retirementPlan: 'ORP', // 'ORP' | 'TRS'
+      floatingRollover: false, // false = resets to 24 hrs every Sep 1 (UTSW fiscal year)
+      theme: 'auto', // 'auto' | 'light' | 'dark'
+    },
+    snapshot: {
+      asOfDate: todayISO(),
+      floatingHours: 0,
+      ptoHours: 0,
+      priorVacationHours: 0,
+      priorSickHours: 0,
+    },
+    // Individual leave days: { date: 'YYYY-MM-DD', hours: 8, status: 'approved'|'planned', bank: 'auto'|'pto'|'sick', label?: string }
+    entries: [],
+  };
+}
+
+/**
+ * Simulates day-by-day balances from snapshot.asOfDate through endISO.
+ * @param {object} state
+ * @param {object} options { monthsAhead?: number, endISO?: string, includePlanned?: boolean, extraEntries?: Array }
+ */
+function runSimulation(state, options = {}) {
+  const {
+    monthsAhead = 24,
+    endISO: customEndISO = null,
+    includePlanned = true,
+    extraEntries = [],
+  } = options;
+
+  const { snapshot, settings } = state;
+  const startISO = snapshot.asOfDate;
+  const endISO = customEndISO || addMonths(startISO, monthsAhead);
+
+  const startYear = Number(startISO.slice(0, 4));
+  const endYear = Number(endISO.slice(0, 4));
+  const holidayMap = getHolidayMap(startYear, endYear + 1);
+
+  // Index active entries by date
+  const entryMap = new Map();
+  const allEntries = [...(state.entries || []), ...extraEntries];
+  for (const e of allEntries) {
+    if (!e || !e.date) continue;
+    if (!includePlanned && e.status === 'planned') continue;
+    // If multiple entries exist for the same date, prefer approved over planned or sum
+    const existing = entryMap.get(e.date);
+    if (!existing) {
+      entryMap.set(e.date, { ...e });
+    } else if (existing.status === 'planned' && e.status === 'approved') {
+      entryMap.set(e.date, { ...e });
+    }
+  }
+
+  let floating = Number(snapshot.floatingHours) || 0;
+  let pto = Number(snapshot.ptoHours) || 0;
+  let priorVac = Number(snapshot.priorVacationHours) || 0;
+  let priorSick = Number(snapshot.priorSickHours) || 0;
+
+  const startPolicy = getPolicyForDate(startISO, settings.hireDate, settings.fte, settings.priorStateMonths);
+
+  const dailySnapshots = new Map();
+  dailySnapshots.set(startISO, {
+    date: startISO,
+    floating: round2(floating),
+    pto: round2(pto),
+    priorVac: round2(priorVac),
+    priorSick: round2(priorSick),
+    cap: startPolicy.maxCap,
+    yos: startPolicy.yos,
+    separationCap: startPolicy.separationCap,
+    lostToCap: 0,
+    actualAccrual: 0,
+    potentialAccrual: 0,
+  });
+
+  const monthsByKey = new Map();
+  const capEvents = [];
+  const accrualEvents = [];
+
+  function ensureMonth(iso) {
+    const mk = monthKey(iso);
+    if (!monthsByKey.has(mk)) {
+      const firstOfMonth = `${mk}-01`;
+      const pol = getPolicyForDate(firstOfMonth, settings.hireDate, settings.fte, settings.priorStateMonths);
+      monthsByKey.set(mk, {
+        monthKey: mk,
+        label: formatMonthYear(firstOfMonth),
+        yos: pol.yos,
+        annualRate: pol.annualPto,
+        monthlyRate: round2(pol.monthlyAccrual),
+        cap: pol.maxCap,
+        separationCap: pol.separationCap,
+        startPto: round2(pto),
+        startFloating: round2(floating),
+        potentialAccrual: 0,
+        actualAccrual: 0,
+        lostToCap: 0,
+        floatingExpired: 0,
+        floatingAdded: 0,
+        floatingUsed: 0,
+        ptoUsed: 0,
+        priorVacUsed: 0,
+        priorSickUsed: 0,
+        daysOffCount: 0,
+        approvedDaysCount: 0,
+        plannedDaysCount: 0,
+        endPto: round2(pto),
+        endFloating: round2(floating),
+        endPriorVac: round2(priorVac),
+        endPriorSick: round2(priorSick),
+        headroom: round2(Math.max(0, pol.maxCap - pto)),
+        clipped: false,
+      });
+    }
+    return monthsByKey.get(mk);
+  }
+
+  // Ensure starting month exists
+  ensureMonth(startISO);
+
+  const totalDays = Math.max(0, diffDays(startISO, endISO));
+
+  for (let i = 1; i <= totalDays; i++) {
+    const curISO = addDays(startISO, i);
+    const dt = parseISO(curISO);
+    const dom = dt.getUTCDate();
+    const mon = dt.getUTCMonth() + 1;
+    const pol = getPolicyForDate(curISO, settings.hireDate, settings.fte, settings.priorStateMonths);
+    const mRec = ensureMonth(curISO);
+
+    let dayPotential = 0;
+    let dayActual = 0;
+    let dayLost = 0;
+
+    // 1. First of month: Fiscal year Floating Holiday reset (Sep 1) + Monthly PTO accrual
+    if (dom === 1) {
+      if (mon === 9) {
+        if (settings.floatingRollover) {
+          floating += pol.floatingAnnual;
+          mRec.floatingAdded = round2(mRec.floatingAdded + pol.floatingAnnual);
+        } else {
+          if (floating > 0.005) {
+            mRec.floatingExpired = round2(mRec.floatingExpired + floating);
+          }
+          floating = pol.floatingAnnual;
+          mRec.floatingAdded = round2(pol.floatingAnnual);
+        }
+      }
+
+      const ptoBefore = pto;
+      dayPotential = pol.monthlyAccrual;
+      if (pto >= pol.maxCap) {
+        dayActual = 0;
+        dayLost = dayPotential;
+      } else if (pto + dayPotential > pol.maxCap) {
+        dayActual = pol.maxCap - pto;
+        dayLost = dayPotential - dayActual;
+        pto = pol.maxCap;
+      } else {
+        dayActual = dayPotential;
+        dayLost = 0;
+        pto += dayPotential;
+      }
+
+      mRec.potentialAccrual = round2(mRec.potentialAccrual + dayPotential);
+      mRec.actualAccrual = round2(mRec.actualAccrual + dayActual);
+      mRec.lostToCap = round2(mRec.lostToCap + dayLost);
+      if (dayLost > 0.005) {
+        mRec.clipped = true;
+        capEvents.push({
+          date: curISO,
+          monthKey: mRec.monthKey,
+          label: mRec.label,
+          cap: pol.maxCap,
+          ptoBeforeAccrual: round2(ptoBefore),
+          potentialAccrual: round2(dayPotential),
+          actualAccrual: round2(dayActual),
+          lostHours: round2(dayLost),
+          hoursOverIfUncapped: round2(ptoBefore + dayPotential - pol.maxCap),
+        });
+      }
+
+      accrualEvents.push({
+        date: curISO,
+        monthKey: mRec.monthKey,
+        potentialAccrual: dayPotential,
+        actualAccrual: dayActual,
+        lostToCap: dayLost,
+        ptoAfter: round2(pto),
+        cap: pol.maxCap,
+      });
+    }
+
+    // 2. Scheduled leave deduction on this date (workdays only)
+    const entry = entryMap.get(curISO);
+    if (entry && isWorkday(curISO, holidayMap)) {
+      let rem = Math.max(0, Number(entry.hours) || HOURS_PER_DAY);
+      mRec.daysOffCount += rem / HOURS_PER_DAY;
+      if (entry.status === 'approved') mRec.approvedDaysCount += rem / HOURS_PER_DAY;
+      else mRec.plannedDaysCount += rem / HOURS_PER_DAY;
+
+      if (entry.bank === 'sick') {
+        const takeSick = Math.min(priorSick, rem);
+        priorSick -= takeSick;
+        rem -= takeSick;
+        mRec.priorSickUsed = round2(mRec.priorSickUsed + takeSick);
+      } else {
+        // UTSW rule: Floating Holiday used first (unless bank explicitly forced to 'pto')
+        if (entry.bank !== 'pto' && floating > 0 && rem > 0) {
+          const takeFloat = Math.min(floating, rem);
+          floating -= takeFloat;
+          rem -= takeFloat;
+          mRec.floatingUsed = round2(mRec.floatingUsed + takeFloat);
+        }
+        // Current PTO used second
+        if (pto > 0 && rem > 0) {
+          const takePto = Math.min(pto, rem);
+          pto -= takePto;
+          rem -= takePto;
+          mRec.ptoUsed = round2(mRec.ptoUsed + takePto);
+        }
+        // Prior Vacation used only after Current PTO is exhausted
+        if (priorVac > 0 && rem > 0) {
+          const takePV = Math.min(priorVac, rem);
+          priorVac -= takePV;
+          rem -= takePV;
+          mRec.priorVacUsed = round2(mRec.priorVacUsed + takePV);
+        }
+      }
+    }
+
+    // Update month end snapshot
+    mRec.endPto = round2(pto);
+    mRec.endFloating = round2(floating);
+    mRec.endPriorVac = round2(priorVac);
+    mRec.endPriorSick = round2(priorSick);
+    mRec.headroom = round2(Math.max(0, pol.maxCap - pto));
+
+    dailySnapshots.set(curISO, {
+      date: curISO,
+      floating: round2(floating),
+      pto: round2(pto),
+      priorVac: round2(priorVac),
+      priorSick: round2(priorSick),
+      cap: pol.maxCap,
+      yos: pol.yos,
+      separationCap: pol.separationCap,
+      lostToCap: round2(dayLost),
+      actualAccrual: round2(dayActual),
+      potentialAccrual: round2(dayPotential),
+    });
+  }
+
+  const months = Array.from(monthsByKey.values());
+
+  // Compute period summaries (Rest of FY, Rest of Calendar Year, Next Calendar Year, Next 12 Months)
+  const fyInfo = getFiscalYearInfo(startISO);
+  const calYear = startYear;
+  const nextCalYear = startYear + 1;
+
+  function summarizeRange(filterFn, title, subtitle) {
+    let potential = 0;
+    let actual = 0;
+    let lost = 0;
+    let ptoUsed = 0;
+    let floatingUsed = 0;
+    let accrualCount = 0;
+    for (const ev of accrualEvents) {
+      if (filterFn(ev.date)) {
+        potential += ev.potentialAccrual;
+        actual += ev.actualAccrual;
+        lost += ev.lostToCap;
+        accrualCount += 1;
+      }
+    }
+    for (const m of months) {
+      // Approximate month usage inclusion via monthKey matching
+      const sampleDate = `${m.monthKey}-15`;
+      if (filterFn(sampleDate)) {
+        ptoUsed += m.ptoUsed;
+        floatingUsed += m.floatingUsed;
+      }
+    }
+    return {
+      title,
+      subtitle,
+      accrualCount,
+      potentialAccrual: round2(potential),
+      actualAccrual: round2(actual),
+      lostToCap: round2(lost),
+      ptoUsed: round2(ptoUsed),
+      floatingUsed: round2(floatingUsed),
+    };
+  }
+
+  const next12End = addMonths(startISO, 12);
+
+  const periodSummaries = {
+    restOfFY: summarizeRange(
+      (d) => d > startISO && d <= fyInfo.endISO,
+      `Rest of ${fyInfo.fyLabel}`,
+      `Through ${fyInfo.endISO.slice(0, 7)} (UTSW Fiscal Year)`
+    ),
+    nextCalYear: summarizeRange(
+      (d) => d.startsWith(`${nextCalYear}-`),
+      `Calendar ${nextCalYear}`,
+      `Jan – Dec ${nextCalYear}`
+    ),
+    next12Months: summarizeRange(
+      (d) => d > startISO && d <= next12End,
+      'Next 12 Months',
+      `${formatMonthYear(addMonths(startISO, 1))} – ${formatMonthYear(next12End)}`
+    ),
+    restOfCalYear: summarizeRange(
+      (d) => d > startISO && d.startsWith(`${calYear}-`),
+      `Rest of ${calYear}`,
+      `Remaining in ${calYear}`
+    ),
+  };
+
+  // Next significant cap event (and immediate one if within 5 days)
+  const firstCapEvent = capEvents[0] || null;
+  const totalLost12Mo = round2(periodSummaries.next12Months.lostToCap);
+
+  // Calculate how many PTO hours need to be used over the next 12 months to lose 0 hours
+  // (upper bound: exact total lost hours, plus any floating holiday hours ahead of PTO if needed)
+  const currentHeadroom = round2(Math.max(0, startPolicy.maxCap - snapshot.ptoHours));
+  const currentPercentOfCap = round2((snapshot.ptoHours / startPolicy.maxCap) * 100);
+  const currentPayoutEligible = round2(snapshot.ptoHours + snapshot.priorVacationHours);
+  const currentOverSeparationCap = round2(
+    Math.max(0, currentPayoutEligible - startPolicy.separationCap)
+  );
+  const targetPtoForExactSepCap = round2(
+    Math.max(0, startPolicy.separationCap - snapshot.priorVacationHours)
+  );
+
+  return {
+    startISO,
+    endISO,
+    startPolicy,
+    fyInfo,
+    holidayMap,
+    dailySnapshots,
+    months,
+    accrualEvents,
+    capEvents,
+    firstCapEvent,
+    periodSummaries,
+    metrics: {
+      currentHeadroom,
+      currentPercentOfCap,
+      currentPayoutEligible,
+      currentOverSeparationCap,
+      targetPtoForExactSepCap,
+      totalLost12Mo,
+      daysToAvoidNext12MoLoss: Math.ceil(totalLost12Mo / HOURS_PER_DAY),
+    },
+  };
+}
+
+// ===== optimizer.js =====
+/**
+ * Strategic Holiday-Bridge Vacation Finder & Retirement/Separation Optimizer
+ */
+
+
+
+
+/**
+ * Expand a start..end date range into non-weekend, non-holiday workdays.
+ */
+function getWorkdaysInRange(startISO, endISO, holidayMap) {
+  const workdays = [];
+  const days = diffDays(startISO, endISO);
+  for (let i = 0; i <= days; i++) {
+    const d = addDays(startISO, i);
+    if (isWorkday(d, holidayMap)) workdays.push(d);
+  }
+  return workdays;
+}
+
+/**
+ * Given a set of leave workdays, expand outward through adjacent weekends & holidays
+ * to find the full consecutive block of days away from work.
+ */
+function expandBreakSpan(leaveWorkdays, holidayMap) {
+  if (!leaveWorkdays.length) return null;
+  const leaveSet = new Set(leaveWorkdays);
+  let spanStart = leaveWorkdays[0];
+  let spanEnd = leaveWorkdays[leaveWorkdays.length - 1];
+
+  while (true) {
+    const prev = addDays(spanStart, -1);
+    if (isWeekend(prev) || holidayMap.has(prev) || leaveSet.has(prev)) {
+      spanStart = prev;
+    } else {
+      break;
+    }
+  }
+  while (true) {
+    const next = addDays(spanEnd, 1);
+    if (isWeekend(next) || holidayMap.has(next) || leaveSet.has(next)) {
+      spanEnd = next;
+    } else {
+      break;
+    }
+  }
+
+  const totalDaysOff = diffDays(spanStart, spanEnd) + 1;
+  const holidaysIncluded = [];
+  for (let i = 0; i < totalDaysOff; i++) {
+    const d = addDays(spanStart, i);
+    if (holidayMap.has(d)) holidaysIncluded.push(holidayMap.get(d));
+  }
+
+  return {
+    spanStart,
+    spanEnd,
+    totalDaysOff,
+    holidaysIncluded,
+  };
+}
+
+/**
+ * Generate ranked holiday-bridge vacation opportunities for a given calendar year
+ * (plus any cap-rescue "holiday desert" trips when cap losses remain).
+ */
+function findHolidayBridgeOpportunities(state, year) {
+  const holidayMap = getHolidayMap(year - 1, year + 1);
+  const holidays = getUtswHolidaysForYear(year);
+  const existingMap = new Map((state.entries || []).map((e) => [e.date, e]));
+  const startISO = state.snapshot.asOfDate;
+
+  // Baseline simulation across the target year + 3 months buffer
+  const simEnd = `${year + 1}-03-02`;
+  const baselineSim = runSimulation(state, { endISO: simEnd, includePlanned: true });
+  const baselineLost = baselineSim.capEvents.reduce((s, e) => s + e.lostHours, 0);
+
+  const candidates = [];
+  const seenKeys = new Set();
+
+  function addCandidate(id, title, category, leaveWorkdays, note) {
+    // Only keep trips that start after snapshot date
+    const validDays = leaveWorkdays.filter((d) => isWorkday(d, holidayMap) && d > startISO);
+    if (!validDays.length) return;
+    const key = validDays.join(',');
+    if (seenKeys.has(key)) return;
+    seenKeys.add(key);
+
+    const span = expandBreakSpan(validDays, holidayMap);
+    const leaveDays = validDays.length;
+    const leaveHours = leaveDays * HOURS_PER_DAY;
+    const ratio = round2(span.totalDaysOff / leaveDays);
+
+    const scheduledCount = validDays.filter((d) => existingMap.has(d)).length;
+    const fullyScheduled = scheduledCount === leaveDays;
+
+    // Simulate cap hours saved if we add the unscheduled days of this trip
+    let capHoursSaved = 0;
+    if (!fullyScheduled) {
+      const extra = validDays
+        .filter((d) => !existingMap.has(d))
+        .map((d) => ({ date: d, hours: HOURS_PER_DAY, status: 'planned', bank: 'auto', label: title }));
+      const withTripSim = runSimulation(state, {
+        endISO: simEnd,
+        includePlanned: true,
+        extraEntries: extra,
+      });
+      const withTripLost = withTripSim.capEvents.reduce((s, e) => s + e.lostHours, 0);
+      capHoursSaved = round2(Math.max(0, baselineLost - withTripLost));
+    }
+
+    // Determine if Floating Holiday is active (e.g. Sept trips right after 24h load)
+    const startsInSep = validDays[0].slice(5, 7) === '09';
+
+    candidates.push({
+      id,
+      title,
+      category, // 'mega' | 'weekend' | 'cap-rescue'
+      leaveWorkdays: validDays,
+      leaveDays,
+      leaveHours,
+      spanStart: span.spanStart,
+      spanEnd: span.spanEnd,
+      totalDaysOff: span.totalDaysOff,
+      holidaysIncluded: span.holidaysIncluded,
+      ratio,
+      capHoursSaved,
+      scheduledCount,
+      fullyScheduled,
+      startsInSep,
+      note,
+    });
+  }
+
+  // Track Thanksgiving / Christmas+NYD so we build special high-leverage combos cleanly
+  const thx = holidays.find((h) => h.shortName === 'Thanksgiving');
+  const xmas = holidays.find((h) => h.shortName === 'Christmas');
+  const nydNextObs = holidays.find((h) => h.shortName === "New Year's (Obs)");
+
+  for (const h of holidays) {
+    const dow = dayOfWeek(h.date); // 1=Mon .. 5=Fri
+
+    // Skip Day After Thanksgiving (handled with Thanksgiving)
+    if (h.shortName === 'Day After Thx') continue;
+
+    // Special: Thanksgiving (Thu + Fri) -> Take Mon-Wed = 9 days off for 3 leave days!
+    if (thx && h.date === thx.date) {
+      const mon = addDays(h.date, -3);
+      const tue = addDays(h.date, -2);
+      const wed = addDays(h.date, -1);
+      addCandidate(
+        `thx-9-${year}`,
+        'Thanksgiving 9-Day Super Break',
+        'mega',
+        [mon, tue, wed],
+        'Highest leverage of the year: 2 paid holidays + 2 weekends = 9 days off for only 3 PTO days.'
+      );
+      continue;
+    }
+
+    // Special: Christmas -> New Year's Bridge
+    if (xmas && h.date === xmas.date) {
+      const dec31 = `${year}-12-31`;
+      const bridgeStart = dow === 5 ? addDays(h.date, 3) : addDays(h.date, 1);
+      const bridgeEnd = nydNextObs ? addDays(nydNextObs.date, -1) : dec31;
+      const bridgeDays = getWorkdaysInRange(bridgeStart, bridgeEnd, holidayMap);
+      if (bridgeDays.length >= 1 && bridgeDays.length <= 4) {
+        addCandidate(
+          `xmas-nyd-${year}`,
+          'Christmas–New Year’s Extended Break',
+          'mega',
+          bridgeDays,
+          'Bridges Christmas and New Year’s paid holidays into a 9–10+ day year-end recharge.'
+        );
+      }
+      // Also option before Christmas if Christmas is later in week (Thu/Fri)
+      if (dow === 5) {
+        addCandidate(
+          `xmas-pre-${year}`,
+          'Pre-Christmas 9-Day Week',
+          'mega',
+          [addDays(h.date, -4), addDays(h.date, -3), addDays(h.date, -2), addDays(h.date, -1)],
+          'Take Mon–Thu before Christmas Observed (Fri) for a full 9-day break.'
+        );
+      }
+      continue;
+    }
+
+    // Skip standalone Dec 31 observed NYD (already bridged with Christmas)
+    if (nydNextObs && h.date === nydNextObs.date) continue;
+
+    // Standard Monday Holiday (MLK, Memorial, Labor, or observed Mon)
+    if (dow === 1) {
+      // Mega 9-day break: Tue–Fri after Monday holiday
+      addCandidate(
+        `mega-${h.date}`,
+        `${h.shortName} 9-Day Week`,
+        'mega',
+        [addDays(h.date, 1), addDays(h.date, 2), addDays(h.date, 3), addDays(h.date, 4)],
+        h.shortName === 'Labor Day'
+          ? 'Perfectly timed right after Sept 1 loads 24 hrs (3 days) of fresh Floating Holidays — uses 3 Floating + just 1 PTO day!'
+          : `Pair ${h.name} (Mon) with Tue–Fri off for 9 consecutive days away using 4 leave days.`
+      );
+      // 4-day long weekend: add Fri before or Tue after
+      addCandidate(
+        `wknd-${h.date}`,
+        `${h.shortName} 4-Day Weekend`,
+        'weekend',
+        [addDays(h.date, -3)],
+        `Just 1 leave day (Fri before ${h.shortName}) gives a 4-day weekend.`
+      );
+    }
+
+    // Standard Friday Holiday (Juneteenth Observed, July 4th Observed, New Year's Fri, etc.)
+    if (dow === 5) {
+      // Mega 9-day break: Mon–Thu before Friday holiday
+      addCandidate(
+        `mega-${h.date}`,
+        `${h.shortName} 9-Day Week`,
+        'mega',
+        [addDays(h.date, -4), addDays(h.date, -3), addDays(h.date, -2), addDays(h.date, -1)],
+        `Take Mon–Thu before ${h.name} (Fri) for 9 consecutive days away using 4 leave days.`
+      );
+      // 4-day long weekend: add Thu before
+      addCandidate(
+        `wknd-${h.date}`,
+        `${h.shortName} 4-Day Weekend`,
+        'weekend',
+        [addDays(h.date, -1)],
+        `Just 1 leave day (Thu before ${h.shortName}) gives a 4-day weekend.`
+      );
+    }
+
+    // Mid-week holiday (Tue, Wed, Thu)
+    if (dow === 2) {
+      // Mon before = 4-day weekend!
+      addCandidate(
+        `wknd-${h.date}`,
+        `${h.shortName} 4-Day Bridge`,
+        'weekend',
+        [addDays(h.date, -1)],
+        `Take Monday off before Tuesday’s ${h.shortName} for a 4-day weekend (4.0x leverage!).`
+      );
+      addCandidate(
+        `mega-${h.date}`,
+        `${h.shortName} 9-Day Week`,
+        'mega',
+        [addDays(h.date, -1), addDays(h.date, 1), addDays(h.date, 2), addDays(h.date, 3)],
+        `Bridge the full week around Tuesday’s ${h.shortName} for 9 consecutive days off.`
+      );
+    } else if (dow === 4) {
+      // Fri after = 4-day weekend!
+      addCandidate(
+        `wknd-${h.date}`,
+        `${h.shortName} 4-Day Bridge`,
+        'weekend',
+        [addDays(h.date, 1)],
+        `Take Friday off after Thursday’s ${h.shortName} for a 4-day weekend (4.0x leverage!).`
+      );
+      addCandidate(
+        `mega-${h.date}`,
+        `${h.shortName} 9-Day Week`,
+        'mega',
+        [addDays(h.date, -3), addDays(h.date, -2), addDays(h.date, -1), addDays(h.date, 1)],
+        `Bridge the full week around Thursday’s ${h.shortName} for 9 consecutive days off.`
+      );
+    } else if (dow === 3) {
+      // Thu+Fri = 5-day break
+      addCandidate(
+        `wknd-${h.date}`,
+        `${h.shortName} 5-Day Midweek Break`,
+        'weekend',
+        [addDays(h.date, 1), addDays(h.date, 2)],
+        `Take Thu–Fri after Wednesday’s ${h.shortName} for 5 consecutive days off.`
+      );
+      addCandidate(
+        `mega-${h.date}`,
+        `${h.shortName} 9-Day Week`,
+        'mega',
+        [addDays(h.date, -2), addDays(h.date, -1), addDays(h.date, 1), addDays(h.date, 2)],
+        `Take Mon–Tue & Thu–Fri around Wednesday’s ${h.shortName} for 9 consecutive days off.`
+      );
+    }
+  }
+
+  // Add "Holiday Desert" Cap-Rescue suggestion (Feb–Apr has zero UTSW holidays!)
+  const yearCapEvents = baselineSim.capEvents.filter((ev) => ev.date.startsWith(`${year}-`));
+  const desertCap = yearCapEvents.find((ev) => {
+    const m = Number(ev.date.slice(5, 7));
+    return m >= 3 && m <= 5;
+  });
+  if (desertCap) {
+    // Suggest a clean mid-March 5-day spring break (Mon–Fri of 3rd full week of March)
+    const mar15 = `${year}-03-15`;
+    const dow = dayOfWeek(mar15);
+    const monday = addDays(mar15, dow === 0 ? 1 : dow === 1 ? 0 : 8 - dow);
+    const springWeek = [0, 1, 2, 3, 4].map((offset) => addDays(monday, offset));
+    addCandidate(
+      `cap-rescue-spring-${year}`,
+      `Spring Break Cap-Rescue (${year})`,
+      'cap-rescue',
+      springWeek,
+      `UTSW has zero paid holidays between MLK Day and Memorial Day (4+ months). Taking a 5-day spring break rescues accrued PTO from your ${desertCap.cap}-hr cap.`
+    );
+  }
+
+  // Sort chronologically by spanStart
+  candidates.sort((a, b) => a.spanStart.localeCompare(b.spanStart));
+  return candidates;
+}
+
+/**
+ * Retirement & Separation Optimizer:
+ * Models both Pre-Retirement Active PTO Glide Path and Remain-on-Payroll Terminal Leave.
+ */
+function calculateRetirementPlan(state, targetLastDayISO) {
+  const { settings, snapshot } = state;
+  const startISO = snapshot.asOfDate;
+
+  if (!targetLastDayISO || targetLastDayISO <= startISO) {
+    return null;
+  }
+
+  // Simulate forward to targetLastDayISO
+  const sim = runSimulation(state, {
+    endISO: targetLastDayISO,
+    includePlanned: true,
+  });
+
+  const endSnap = sim.dailySnapshots.get(targetLastDayISO);
+  if (!endSnap) return null;
+
+  const pol = getPolicyForDate(targetLastDayISO, settings.hireDate, settings.fte, settings.priorStateMonths);
+  const payoutEligible = round2(endSnap.pto + endSnap.priorVac);
+  const lumpSumHours = round2(Math.min(payoutEligible, pol.separationCap));
+  const excessOverCap = round2(Math.max(0, payoutEligible - pol.separationCap));
+  const forfeitedFloating = round2(endSnap.floating);
+  const totalAtRiskHours = round2(excessOverCap + forfeitedFloating);
+  const targetPtoForExactCap = round2(Math.max(0, pol.separationCap - endSnap.priorVac));
+
+  // Strategy A: Active Pre-Retirement PTO Glide Path
+  // How many additional leave days (Floating + PTO) need to be scheduled BEFORE targetLastDayISO
+  // to absorb totalAtRiskHours? Note: if taking them frees up cap room earlier, we approximate accurately
+  // by solving iteratively (adding 1 workday at a time backwards from targetLastDayISO until excess <= 0).
+  const startYear = Number(startISO.slice(0, 4));
+  const endYear = Number(targetLastDayISO.slice(0, 4)) + 2;
+  const holidayMap = getHolidayMap(startYear, endYear);
+  const existingSet = new Set((state.entries || []).map((e) => e.date));
+
+  let glideWorkdaysNeeded = 0;
+  let glideStartISO = targetLastDayISO;
+  let glideEndSnap = endSnap;
+
+  if (totalAtRiskHours > 0.5) {
+    const addedDays = [];
+    let cursor = targetLastDayISO;
+    let guard = 0;
+    while (cursor > startISO && guard < 120) {
+      if (isWorkday(cursor, holidayMap) && !existingSet.has(cursor)) {
+        addedDays.push({
+          date: cursor,
+          hours: HOURS_PER_DAY,
+          status: 'planned',
+          bank: 'auto',
+          label: 'Pre-Retirement Glide',
+        });
+        guard++;
+        const testSim = runSimulation(state, {
+          endISO: targetLastDayISO,
+          includePlanned: true,
+          extraEntries: addedDays,
+        });
+        const snap = testSim.dailySnapshots.get(targetLastDayISO);
+        const remExcess = Math.max(0, snap.pto + snap.priorVac - pol.separationCap) + snap.floating;
+        glideEndSnap = snap;
+        glideWorkdaysNeeded = addedDays.length;
+        glideStartISO = cursor;
+        if (remExcess <= 4) {
+          break;
+        }
+      }
+      cursor = addDays(cursor, -1);
+    }
+  }
+
+  // Strategy B: Remain on Payroll (Terminal Leave) after Last Physical Day Worked
+  // Under UT System HOP 3.3.1 (with institutional approval):
+  // - Exhausts excessOverCap (no new PTO accrues during terminal leave)
+  // - Collects paid UTSW holidays that fall inside the terminal leave span!
+  let terminalEndDate = targetLastDayISO;
+  let terminalWorkdays = 0;
+  let terminalPaidHolidays = [];
+  if (excessOverCap > 0.5) {
+    let remHours = excessOverCap;
+    let cur = targetLastDayISO;
+    let safety = 0;
+    while (remHours > 0.01 && safety < 250) {
+      cur = addDays(cur, 1);
+      safety++;
+      if (isWeekend(cur)) continue;
+      if (holidayMap.has(cur)) {
+        terminalPaidHolidays.push(holidayMap.get(cur));
+        continue;
+      }
+      remHours = Math.max(0, remHours - HOURS_PER_DAY);
+      terminalWorkdays++;
+      terminalEndDate = cur;
+    }
+  }
+
+  // Also check 20-year milestone (388-hr separation cap!)
+  const hireYear = Number(settings.hireDate.slice(0, 4));
+  const hireMD = settings.hireDate.slice(4); // -MM-DD
+  const twentyYrISO = `${hireYear + 20}${hireMD}`;
+  const daysTo20Yr = diffDays(targetLastDayISO, twentyYrISO);
+
+  return {
+    targetLastDayISO,
+    yos: pol.yos,
+    separationCap: pol.separationCap,
+    endSnap,
+    payoutEligible,
+    lumpSumHours,
+    excessOverCap,
+    forfeitedFloating,
+    totalAtRiskHours,
+    targetPtoForExactCap,
+    glide: {
+      workdaysNeeded: glideWorkdaysNeeded,
+      hoursNeeded: glideWorkdaysNeeded * HOURS_PER_DAY,
+      suggestedStartISO: glideStartISO,
+      projectedEndPto: glideEndSnap.pto,
+      projectedEndFloating: glideEndSnap.floating,
+      projectedEndPayout: round2(Math.min(glideEndSnap.pto + glideEndSnap.priorVac, pol.separationCap)),
+    },
+    terminal: {
+      officialRetirementDate: terminalEndDate,
+      workdaysBurned: terminalWorkdays,
+      bonusPaidHolidays: terminalPaidHolidays,
+      remainingLumpSumHours: lumpSumHours,
+    },
+    twentyYearMilestone: {
+      dateISO: twentyYrISO,
+      alreadyReached: daysTo20Yr <= 0,
+      daysRemaining: Math.max(0, daysTo20Yr),
+      capIncrease: 48, // 340 -> 388
+    },
+  };
+}
+
+// ===== importer.js =====
+/**
+ * Snagit Rolling Screenshot OCR + UKG/myTime Schedule & Accrual Parser
+ * Runs 100% client-side in the browser (Tesseract.js loaded lazily on demand).
+ */
+
+const MONTHS = [
+  { num: 1, names: ['january', 'jan'] },
+  { num: 2, names: ['february', 'feb'] },
+  { num: 3, names: ['march', 'mar'] },
+  { num: 4, names: ['april', 'apr'] },
+  { num: 5, names: ['may'] },
+  { num: 6, names: ['june', 'jun'] },
+  { num: 7, names: ['july', 'jul'] },
+  { num: 8, names: ['august', 'aug'] },
+  { num: 9, names: ['september', 'sept', 'sep'] },
+  { num: 10, names: ['october', 'oct'] },
+  { num: 11, names: ['november', 'nov'] },
+  { num: 12, names: ['december', 'dec'] },
+];
+
+const WEEKDAYS_RE = /\b(mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)\b/i;
+
+function matchMonthName(str) {
+  const clean = str.toLowerCase().replace(/[^a-z]/g, '');
+  if (clean.length < 3) return null;
+  for (const m of MONTHS) {
+    for (const n of m.names) {
+      if (clean.startsWith(n)) return m.num;
+    }
+  }
+  return null;
+}
+
+/**
+ * Lazy-load Tesseract.js v5 from jsDelivr CDN when the user initiates screenshot OCR.
+ */
+async function ensureTesseract() {
+  if (window.Tesseract) return window.Tesseract;
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+    script.async = true;
+    script.onload = () => {
+      if (window.Tesseract) resolve(window.Tesseract);
+      else reject(new Error('Tesseract failed to initialize.'));
+    };
+    script.onerror = () =>
+      reject(new Error('Could not load OCR engine. Make sure you are online, or paste text manually.'));
+    document.head.appendChild(script);
+  });
+}
+
+/**
+ * Loads an Image from a File/Blob.
+ */
+function loadImage(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      URL.revokeObjectURL(url);
+      resolve(img);
+    };
+    img.onerror = () => {
+      URL.revokeObjectURL(url);
+      reject(new Error('Unable to read image file.'));
+    };
+    img.src = url;
+  });
+}
+
+/**
+ * Slices a tall Snagit rolling screenshot into overlapping high-contrast strips
+ * so OCR stays crisp and never drops lines on 4000px+ captures.
+ */
+function createOcrStrips(img) {
+  const srcW = img.naturalWidth || img.width;
+  const srcH = img.naturalHeight || img.height;
+
+  // Upscale narrow captures so glyph height is crisp for Tesseract
+  const targetWidth = Math.max(srcW, Math.min(1200, srcW * 2.5));
+  const scale = targetWidth / srcW;
+
+  const stripSrcHeight = srcH > 1500 ? 1100 : srcH;
+  const overlapSrc = srcH > 1500 ? 180 : 0;
+
+  const strips = [];
+  let y = 0;
+  while (y < srcH) {
+    const h = Math.min(stripSrcHeight, srcH - y);
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(srcW * scale);
+    canvas.height = Math.round(h * scale);
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, y, srcW, h, 0, 0, canvas.width, canvas.height);
+
+    // Light grayscale + contrast boost for crisp UKG UI text
+    const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    const data = imgData.data;
+    for (let i = 0; i < data.length; i += 4) {
+      const lum = 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+      const boosted = Math.max(0, Math.min(255, (lum - 128) * 1.35 + 128));
+      data[i] = data[i + 1] = data[i + 2] = boosted;
+    }
+    ctx.putImageData(imgData, 0, 0);
+
+    strips.push(canvas);
+    if (y + h >= srcH) break;
+    y += stripSrcHeight - overlapSrc;
+  }
+
+  return strips;
+}
+
+/**
+ * Run OCR on a Snagit screenshot File and parse UTSW myTime schedule + balances.
+ */
+async function scanMyTimeScreenshot(file, options = {}) {
+  const { startYear = new Date().getFullYear(), onProgress = () => {} } = options;
+
+  onProgress(5, 'Loading image...');
+  const img = await loadImage(file);
+  const strips = createOcrStrips(img);
+
+  onProgress(12, 'Loading on-device OCR engine...');
+  const Tesseract = await ensureTesseract();
+
+  const worker = await Tesseract.createWorker('eng');
+  const stripTexts = [];
+
+  try {
+    for (let i = 0; i < strips.length; i++) {
+      const basePct = 15 + Math.round((i / strips.length) * 80);
+      onProgress(basePct, `Scanning section ${i + 1} of ${strips.length}...`);
+      const res = await worker.recognize(strips[i]);
+      stripTexts.push(res.data.text || '');
+    }
+  } finally {
+    await worker.terminate();
+  }
+
+  onProgress(98, 'Parsing myTime dates & balances...');
+  const combinedText = stripTexts.join('\n---SECTION---\n');
+  const parsed = parseMyTimeText(combinedText, { startYear });
+  onProgress(100, 'Done');
+  return {
+    ...parsed,
+    rawText: combinedText,
+    stripCount: strips.length,
+    imageSize: { width: img.naturalWidth, height: img.naturalHeight },
+  };
+}
+
+/**
+ * Parses UKG / myTime schedule text (from OCR or copy-paste) and optional accrual balances.
+ */
+function parseMyTimeText(rawText, options = {}) {
+  const { startYear = new Date().getFullYear() } = options;
+  const lines = rawText
+    .split(/\r?\n/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+
+  // 1. Try to detect accrual balances if present in the pasted text / screenshot
+  const balances = {};
+  const balPatterns = [
+    { key: 'floatingHours', re: /floating\s*holiday[^0-9]*([0-9]+(?:\.[0-9]+)?)/i },
+    { key: 'ptoHours', re: /(?:current\s*)?\bpto\b(?:\s*bank|\s*balance|\s*accrual)?[^0-9]*([0-9]+(?:\.[0-9]+)?)/i },
+    { key: 'priorVacationHours', re: /prior\s*vacation[^0-9]*([0-9]+(?:\.[0-9]+)?)/i },
+    { key: 'priorSickHours', re: /prior\s*sick[^0-9]*([0-9]+(?:\.[0-9]+)?)/i },
+  ];
+  for (const { key, re } of balPatterns) {
+    const m = rawText.match(re);
+    if (m) {
+      const val = parseFloat(m[1]);
+      if (!Number.isNaN(val) && val < 5000) balances[key] = val;
+    }
+  }
+
+  // 2. Walk schedule lines chronologically tracking week range headers
+  let curYear = Number(startYear) || new Date().getFullYear();
+  let curStartMonth = null;
+  let curStartDay = null;
+  let curEndMonth = null;
+  let lastSeenMonth = null;
+
+  const detectedByDate = new Map();
+
+  // Regex for week header like "November 29 - December 05" or "January 03 - 09"
+  const weekRangeRe =
+    /^([A-Za-z]{3,12})\s+(\d{1,2})\s*[-–—]\s*(?:([A-Za-z]{3,12})\s+)?(\d{1,2})(?:,?\s*(\d{4}))?/;
+
+  // Track recent day anchor (weekday + day number) seen in preceding 1–3 lines
+  let pendingDay = null; // { dayNum, lineIdx }
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+
+    // Check explicit year mention like "2027"
+    const yearMatch = line.match(/\b(202[5-9]|203[0-5])\b/);
+    if (yearMatch && !weekRangeRe.test(line)) {
+      const y = Number(yearMatch[1]);
+      if (y >= 2025 && y <= 2035) curYear = y;
+    }
+
+    // Check week range header
+    const wm = line.match(weekRangeRe);
+    if (wm) {
+      const m1 = matchMonthName(wm[1]);
+      const d1 = parseInt(wm[2], 10);
+      const m2 = wm[3] ? matchMonthName(wm[3]) : m1;
+      const d2 = parseInt(wm[4], 10);
+      if (m1 && d1 >= 1 && d1 <= 31 && d2 >= 1 && d2 <= 31) {
+        if (wm[5]) {
+          curYear = parseInt(wm[5], 10);
+        } else if (lastSeenMonth !== null && lastSeenMonth >= 11 && m1 <= 2) {
+          curYear += 1;
+        }
+        curStartMonth = m1;
+        curStartDay = d1;
+        curEndMonth = m2 || m1;
+        lastSeenMonth = curEndMonth;
+        pendingDay = null;
+        continue;
+      }
+    }
+
+    // Check standalone month + day (e.g. "Dec 28" or "2026-12-28")
+    const isoMatch = line.match(/\b(202[5-9]|203[0-5])-(\d{2})-(\d{2})\b/);
+    if (isoMatch) {
+      const iso = isoMatch[0];
+      if (/approved|time\s*off|pto|vacation|floating|request/i.test(line)) {
+        const hrs = extractHours(line);
+        detectedByDate.set(iso, {
+          date: iso,
+          hours: hrs,
+          status: /pending|submitted/i.test(line) ? 'planned' : 'approved',
+          label: 'Imported from myTime',
+          sourceLine: line,
+        });
+      }
+      continue;
+    }
+
+    // Check day badge line like "Mon 30" or "Mon" followed by "30"
+    const dayPair = line.match(/^(?:Mon|Tue|Tues|Wed|Thu|Thur|Thurs|Fri|Sat|Sun)\b[^0-9]{0,5}(\d{1,2})\b/i);
+    if (dayPair) {
+      const dn = parseInt(dayPair[1], 10);
+      if (dn >= 1 && dn <= 31) {
+        pendingDay = { dayNum: dn, lineIdx: i };
+      }
+    } else if (WEEKDAYS_RE.test(line) && line.length <= 12) {
+      // Day number might be on the very next line
+      const nextLine = lines[i + 1] || '';
+      const nextNum = nextLine.match(/^(\d{1,2})\b/);
+      if (nextNum) {
+        const dn = parseInt(nextNum[1], 10);
+        if (dn >= 1 && dn <= 31) {
+          pendingDay = { dayNum: dn, lineIdx: i + 1 };
+        }
+      }
+    } else if (/^\d{1,2}$/.test(line)) {
+      const dn = parseInt(line, 10);
+      if (dn >= 1 && dn <= 31 && (!pendingDay || i - pendingDay.lineIdx > 1)) {
+        pendingDay = { dayNum: dn, lineIdx: i };
+      }
+    }
+
+    // Check if this line indicates a Time Off Request
+    const isTimeOffLine =
+      /\[?\s*approved\s*\]?/i.test(line) ||
+      /time\s*off\s*request/i.test(line) ||
+      /\[?\s*submitted\s*\]?/i.test(line);
+
+    if (isTimeOffLine && curStartMonth !== null) {
+      // Look for dayNum on this line or recent pendingDay within 3 lines
+      let dayNum = null;
+      const inlineDay = line.match(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b[^0-9]{0,4}(\d{1,2})\b/i);
+      if (inlineDay) {
+        dayNum = parseInt(inlineDay[1], 10);
+      } else if (pendingDay && i - pendingDay.lineIdx <= 4) {
+        dayNum = pendingDay.dayNum;
+      }
+
+      if (dayNum && dayNum >= 1 && dayNum <= 31) {
+        // Resolve which month/year this dayNum belongs to within [curStartMonth..curEndMonth]
+        let resolvedMonth = curStartMonth;
+        let resolvedYear = curYear;
+
+        if (curEndMonth && curEndMonth !== curStartMonth) {
+          // Cross-month week (e.g., Nov 29 - Dec 05 or Dec 27 - Jan 02)
+          if (dayNum < curStartDay) {
+            resolvedMonth = curEndMonth;
+            if (curStartMonth === 12 && curEndMonth === 1) {
+              resolvedYear = curYear + 1;
+            }
+          }
+        }
+
+        const iso = `${resolvedYear}-${String(resolvedMonth).padStart(2, '0')}-${String(dayNum).padStart(2, '0')}`;
+        const combinedContext = `${line} ${lines[i + 1] || ''}`;
+        const hours = extractHours(combinedContext);
+        const status = /submitted|pending/i.test(combinedContext) ? 'planned' : 'approved';
+
+        if (!detectedByDate.has(iso)) {
+          detectedByDate.set(iso, {
+            date: iso,
+            hours,
+            status,
+            label: 'myTime Approved',
+            sourceLine: line,
+          });
+        }
+      }
+    }
+  }
+
+  const entries = Array.from(detectedByDate.values()).sort((a, b) => a.date.localeCompare(b.date));
+  return { entries, balances };
+}
+
+function extractHours(text) {
+  if (/\(half\)|half\s*day/i.test(text)) return 4;
+  const hMatch = text.match(/(\d+(?:\.\d+)?)\s*(?:hrs?|hours?)\b/i);
+  if (hMatch) {
+    const h = parseFloat(hMatch[1]);
+    if (h > 0 && h <= 12) return h;
+  }
+  return HOURS_PER_DAY;
+}
+
+// ===== export.js =====
+/**
+ * Apple Calendar (.ics) Cap Alerts, iCloud JSON Backup/Restore, and AirDrop/iMessage Sync Links
+ */
+
+function icsDate(iso) {
+  return iso.replace(/-/g, '');
+}
+
+function escapeIcsText(str) {
+  return String(str || '')
+    .replace(/\\/g, '\\\\')
+    .replace(/;/g, '\\;')
+    .replace(/,/g, '\\,')
+    .replace(/\n/g, '\\n');
+}
+
+/**
+ * Generates an RFC 5545 .ics calendar file containing UTSW PTO Cap Warnings
+ * and Fiscal Year reminders for native Apple Calendar / iCloud alerts.
+ */
+function buildCapAlertsICS(sim) {
+  const nowStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//UTSW PTO Planner//Cap Alerts//EN',
+    'CALSCALE:GREGORIAN',
+    'METHOD:PUBLISH',
+    'X-WR-CALNAME:UTSW PTO Cap Alerts',
+  ];
+
+  const addedUids = new Set();
+
+  function pushEvent(uid, dateISO, summary, description, alarmDaysBefore = 0) {
+    if (addedUids.has(uid)) return;
+    addedUids.add(uid);
+    const nextDay = addDays(dateISO, 1);
+    lines.push('BEGIN:VEVENT');
+    lines.push(`UID:${uid}@utsw-pto-planner`);
+    lines.push(`DTSTAMP:${nowStamp}`);
+    lines.push(`DTSTART;VALUE=DATE:${icsDate(dateISO)}`);
+    lines.push(`DTEND;VALUE=DATE:${icsDate(nextDay)}`);
+    lines.push(`SUMMARY:${escapeIcsText(summary)}`);
+    lines.push(`DESCRIPTION:${escapeIcsText(description)}`);
+    lines.push('BEGIN:VALARM');
+    lines.push('ACTION:DISPLAY');
+    lines.push(`TRIGGER:-P${alarmDaysBefore}D`);
+    lines.push(`DESCRIPTION:${escapeIcsText(summary)}`);
+    lines.push('END:VALARM');
+    lines.push('END:VEVENT');
+  }
+
+  // Up to the first 6 cap collisions over the next 18 months
+  const caps = (sim.capEvents || []).slice(0, 6);
+  for (const ev of caps) {
+    const daysNeeded = Math.ceil(ev.lostHours / 8);
+    const warn45 = addDays(ev.date, -45);
+    const warn14 = addDays(ev.date, -14);
+
+    if (warn45 >= sim.startISO) {
+      pushEvent(
+        `cap45-${ev.date}`,
+        warn45,
+        `UTSW PTO: 45d to ${ev.cap}h Cap (${formatShortDate(ev.date)})`,
+        `Projected to lose ${ev.lostHours.toFixed(2)} PTO hrs on ${formatFullDate(ev.date)} (cap ${ev.cap} hrs). Schedule at least ${daysNeeded} PTO day(s) before ${formatShortDate(ev.date)} to keep full accrual.`,
+        0
+      );
+    }
+    if (warn14 >= sim.startISO) {
+      pushEvent(
+        `cap14-${ev.date}`,
+        warn14,
+        `⚠️ UTSW PTO Cap in 14 Days — Lose ${ev.lostHours.toFixed(1)}h`,
+        `Action needed before ${formatFullDate(ev.date)}: schedule ${daysNeeded}+ PTO day(s) in myTime so you do not forfeit ${ev.lostHours.toFixed(2)} hrs at the ${ev.cap}-hr cap.`,
+        0
+      );
+    }
+    pushEvent(
+      `cap0-${ev.date}`,
+      ev.date,
+      `🛑 UTSW PTO Cap Hit (${ev.cap}h) — ${ev.lostHours.toFixed(1)}h Lost`,
+      `Monthly accrual clipped by ${ev.lostHours.toFixed(2)} hrs at ${ev.cap}h cap.`,
+      1
+    );
+  }
+
+  // Add next Fiscal Year Floating Holiday & YOS Bump reminder (Sep 1)
+  const startY = Number(sim.startISO.slice(0, 4));
+  for (const y of [startY, startY + 1]) {
+    const sep1 = `${y}-09-01`;
+    if (sep1 >= sim.startISO && sep1 <= sim.endISO) {
+      pushEvent(
+        `fy-reset-${y}`,
+        sep1,
+        'UTSW Fiscal Year: +24h Floating Holidays & PTO Cap Bump',
+        'UTSW loads 3 fresh Floating Holidays (24 hrs) today and updates your Years of Service PTO accrual rate & 135% cap.',
+        7
+      );
+    }
+  }
+
+  lines.push('END:VCALENDAR');
+  return lines.join('\r\n');
+}
+
+function triggerFileDownload(filename, content, mimeType) {
+  const blob = new Blob([content], { type: mimeType });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+
+function downloadCapAlertsICS(sim) {
+  const ics = buildCapAlertsICS(sim);
+  triggerFileDownload(`utsw-pto-cap-alerts-${todayISO()}.ics`, ics, 'text/calendar;charset=utf-8');
+}
+
+function exportStateJSON(state) {
+  const payload = JSON.stringify(state, null, 2);
+  triggerFileDownload(`utsw-pto-plan-${state.snapshot.asOfDate || todayISO()}.json`, payload, 'application/json');
+}
+
+function parseImportedJSON(text) {
+  const obj = JSON.parse(text);
+  if (!obj || typeof obj !== 'object' || !obj.snapshot || !obj.settings) {
+    throw new Error('This file does not look like a UTSW PTO Planner backup.');
+  }
+  return obj;
+}
+
+// ── Compact URL Hash Sync (for AirDrop / iMessage / Notes between Mac, iPhone, iPad) ──
+
+function utf8ToBase64Url(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+function base64UrlToUtf8(b64) {
+  let norm = b64.replace(/-/g, '+').replace(/_/g, '/');
+  while (norm.length % 4) norm += '=';
+  const bin = atob(norm);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+function buildSyncUrl(state) {
+  const compact = {
+    v: 1,
+    s: state.settings,
+    n: state.snapshot,
+    e: (state.entries || []).map((x) => [x.date, x.hours, x.status === 'approved' ? 1 : 0, x.bank || 'auto', x.label || '']),
+  };
+  const encoded = utf8ToBase64Url(JSON.stringify(compact));
+  const base = `${window.location.origin}${window.location.pathname}`;
+  return `${base}#sync=${encoded}`;
+}
+
+function tryDecodeSyncHash(hashStr) {
+  if (!hashStr || !hashStr.includes('sync=')) return null;
+  const raw = hashStr.split('sync=')[1].split('&')[0];
+  if (!raw) return null;
+  const compact = JSON.parse(base64UrlToUtf8(raw));
+  if (!compact || !compact.n || !compact.s) return null;
+  return {
+    version: compact.v || 1,
+    settings: compact.s,
+    snapshot: compact.n,
+    entries: (compact.e || []).map(([date, hours, st, bank, label]) => ({
+      date,
+      hours: Number(hours) || 8,
+      status: st === 1 ? 'approved' : 'planned',
+      bank: bank || 'auto',
+      label: label || '',
+    })),
+  };
+}
+
+// ===== app.js =====
+/**
+ * UTSW PTO Planner — Main UI Controller & Interactive Visualizations
+ */
+
+
+
+
+
+const STORAGE_KEY = 'utsw_pto_planner_state_v1';
+
+// ── UI State ──
+let state = loadState();
+let ui = {
+  activeTab: 'dashboard',
+  periodKey: 'restOfFY',
+  includePlanned: true,
+  stratYear: 2027,
+  stratCat: 'all',
+  calYearMode: '2026-2027',
+  selectedChartMonthIdx: null,
+  ocrResult: null,
+};
+
+function esc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function fmtH(n, digits = 2) {
+  return Number(n || 0).toFixed(digits);
+}
+
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => el.classList.remove('show'), 2800);
+}
+
+// ── State Persistence & URL Sync Hash ──
+
+function loadState() {
+  // 1. Check if opened via an AirDrop / iMessage #sync= link
+  try {
+    const synced = tryDecodeSyncHash(window.location.hash);
+    if (synced) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(synced));
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+      setTimeout(() => showToast('Synced plan loaded from link!'), 300);
+      return synced;
+    }
+  } catch (err) {
+    console.warn('Sync link decode failed:', err);
+  }
+
+  // 2. Load from localStorage
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.snapshot && parsed.settings) return parsed;
+    }
+  } catch (err) {
+    console.warn('localStorage load failed:', err);
+  }
+
+  return createDefaultState();
+}
+
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch (err) {
+    console.warn('Could not persist state:', err);
+  }
+}
+
+function applyTheme() {
+  const t = state.settings.theme || 'auto';
+  if (t === 'auto') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', t);
+}
+
+// ── Core Render Coordinator ──
+
+let latestSim = null;
+
+function renderAll() {
+  applyTheme();
+  latestSim = runSimulation(state, {
+    monthsAhead: 24,
+    includePlanned: ui.includePlanned,
+  });
+
+  const pol = latestSim.startPolicy;
+  document.getElementById('header-subtitle').textContent =
+    `${pol.yos} YOS · ${pol.monthlyAccrual.toFixed(2)} hrs/mo · Cap ${pol.maxCap} hrs`;
+
+  renderDashboard(latestSim);
+  if (ui.activeTab === 'strategist') renderStrategist();
+  if (ui.activeTab === 'calendar') renderCalendar(latestSim);
+  if (ui.activeTab === 'retirement') renderRetirement();
+  if (ui.activeTab === 'sync') populateSnapshotForm();
+}
+
+// ── Tab 1: Dashboard ──
+
+function renderDashboard(sim) {
+  const { snapshot, settings } = state;
+  const pol = sim.startPolicy;
+  const period = sim.periodSummaries[ui.periodKey] || sim.periodSummaries.restOfFY;
+  const firstCap = sim.firstCapEvent;
+
+  // Update dynamic period button labels
+  const periodBtns = document.querySelectorAll('#period-switcher .seg-btn');
+  periodBtns.forEach((btn) => {
+    const k = btn.dataset.period;
+    if (k === 'restOfFY') btn.textContent = `Rest of ${sim.fyInfo.fyLabel}`;
+    if (k === 'nextCalYear') btn.textContent = `Calendar ${Number(sim.startISO.slice(0, 4)) + 1}`;
+    if (k === 'restOfCalYear') btn.textContent = `Rest of ${sim.startISO.slice(0, 4)}`;
+    btn.classList.toggle('active', k === ui.periodKey);
+  });
+
+  // 1. Cap Alert Banner (or First-Run Welcome Banner if all balances are blank)
+  const alertEl = document.getElementById('dash-alert');
+  const isBlankStart =
+    snapshot.ptoHours === 0 &&
+    snapshot.floatingHours === 0 &&
+    snapshot.priorVacationHours === 0 &&
+    snapshot.priorSickHours === 0 &&
+    (!state.entries || state.entries.length === 0);
+
+  if (isBlankStart) {
+    alertEl.innerHTML = `
+      <div class="alert-banner warning">
+        <div>
+          <div class="alert-title">👋 Welcome! Load Your Private UTSW Balances</div>
+          <div class="alert-desc">This hosted app stores zero personal data on any server. Import your local JSON backup file or enter your current myTime balances to activate your dashboard.</div>
+        </div>
+        <div class="row no-print">
+          <button class="btn btn-primary btn-sm" id="btn-welcome-import">Import JSON Backup</button>
+          <button class="btn btn-sm" data-jump="sync">Enter Balances Manually</button>
+        </div>
+      </div>`;
+    const btnWelcomeImp = document.getElementById('btn-welcome-import');
+    if (btnWelcomeImp) {
+      btnWelcomeImp.addEventListener('click', () => document.getElementById('json-file-input').click());
+    }
+  } else if (firstCap) {
+    const daysNeeded = Math.ceil(firstCap.lostHours / HOURS_PER_DAY);
+    const total12Lost = sim.metrics.totalLost12Mo;
+    const isUrgent = firstCap.date <= addDays(sim.startISO, 45);
+    alertEl.innerHTML = `
+      <div class="alert-banner ${isUrgent ? 'danger' : 'warning'}">
+        <div>
+          <div class="alert-title">
+            ${isUrgent ? '⚠️ Imminent 135% Cap Collision' : '🔔 Upcoming 135% Cap Warning'}:
+            ${esc(formatFullDate(firstCap.date))}
+          </div>
+          <div class="alert-desc">
+            You are projected to hit your <strong>${firstCap.cap} hr</strong> cap and forfeit
+            <strong class="num">${fmtH(firstCap.lostHours)} hrs</strong> on ${esc(formatShortDate(firstCap.date))}
+            (${daysNeeded} PTO day${daysNeeded === 1 ? '' : 's'} short).
+            Over the next 12 months, <strong class="num">${fmtH(total12Lost)} hrs</strong> (~${Math.ceil(total12Lost / 8)} days) are at risk unless more PTO is scheduled.
+          </div>
+        </div>
+        <div class="row no-print">
+          <button class="btn btn-primary btn-sm" data-jump="strategist">Plan Holiday Breaks</button>
+          <button class="btn btn-sm" id="btn-ics-banner">Add Calendar Alert</button>
+        </div>
+      </div>`;
+    const btnIcs = document.getElementById('btn-ics-banner');
+    if (btnIcs) btnIcs.addEventListener('click', () => {
+      downloadCapAlertsICS(sim);
+      showToast('Downloaded Apple Calendar Cap Alerts (.ics)');
+    });
+  } else {
+    alertEl.innerHTML = `
+      <div class="alert-banner safe">
+        <div>
+          <div class="alert-title">✓ Cap-Safe for the Next 24 Months</div>
+          <div class="alert-desc">Your scheduled time off keeps your PTO balance below the 135% cap across every upcoming monthly accrual. Zero hours forfeited!</div>
+        </div>
+      </div>`;
+  }
+
+  // 2. Hero 4 KPI Cards
+  const pct = Math.min(100, sim.metrics.currentPercentOfCap);
+  const barColor = pct >= 90 ? 'var(--red)' : pct >= 78 ? 'var(--amber)' : 'var(--green)';
+  const headroom = sim.metrics.currentHeadroom;
+  const lostInPeriod = period.lostToCap;
+
+  document.getElementById('dash-kpis').innerHTML = `
+    <div class="card">
+      <div class="kpi-label">Current PTO vs 135% Cap</div>
+      <div class="kpi-value num">${fmtH(snapshot.ptoHours)}<span class="kpi-unit">/ ${pol.maxCap} hrs</span></div>
+      <div class="progress-track">
+        <div class="progress-fill" style="width:${pct}%;background:${barColor};"></div>
+      </div>
+      <div class="kpi-meta">
+        <strong class="num">${pct.toFixed(1)}%</strong> full ·
+        <strong class="num ${headroom < 20 ? 'text-red' : ''}">${fmtH(headroom)} hrs</strong> headroom
+        (${(headroom / 8).toFixed(1)} days)
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="kpi-label">Accruing · ${esc(period.title)}</div>
+      <div class="kpi-value num">${fmtH(period.actualAccrual)}<span class="kpi-unit">hrs net</span></div>
+      <div class="kpi-meta">
+        Potential: <strong class="num">${fmtH(period.potentialAccrual)} hrs</strong> (${period.accrualCount} mos)<br/>
+        ${
+          lostInPeriod > 0.01
+            ? `<span class="text-red">−${fmtH(lostInPeriod)} hrs lost to cap</span>`
+            : `<span class="text-green">✓ 0 hrs lost to cap</span>`
+        }
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="kpi-label">Next Cap Collision</div>
+      <div class="kpi-value num" style="font-size:23px;">
+        ${firstCap ? esc(formatShortDate(firstCap.date)) : '<span class="text-green">None</span>'}
+      </div>
+      <div class="kpi-meta">
+        ${
+          firstCap
+            ? `Clips <strong class="text-red num">${fmtH(firstCap.lostHours)} hrs</strong> on 1st of month<br/>12-mo at risk: <strong class="num">${fmtH(sim.metrics.totalLost12Mo)} hrs</strong>`
+            : `All ${sim.accrualEvents.length} projected accruals fit under your cap.`
+        }
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="kpi-label">Separation Payout Pool</div>
+      <div class="kpi-value num">${fmtH(sim.metrics.currentPayoutEligible)}<span class="kpi-unit">/ ${pol.separationCap} cap</span></div>
+      <div class="kpi-meta">
+        Prior Vac (${fmtH(snapshot.priorVacationHours)}) + PTO (${fmtH(snapshot.ptoHours)})<br/>
+        ${
+          sim.metrics.currentOverSeparationCap > 0
+            ? `<span class="text-amber">+${fmtH(sim.metrics.currentOverSeparationCap)} hrs above ${pol.separationCap}h cap</span>`
+            : `<span class="text-green">Within ${pol.separationCap}h payout cap</span>`
+        }
+      </div>
+    </div>
+  `;
+
+  document.getElementById('chart-yos-badge').textContent =
+    `${pol.yos} YOS · ${pol.monthlyAccrual.toFixed(2)}h/mo · Cap ${pol.maxCap}h`;
+
+  // 3. Trajectory SVG Chart (first 18 months)
+  renderTrajectoryChart(sim);
+
+  // 4. All 4 Leave Banks Card
+  document.getElementById('banks-as-of').textContent =
+    `Snapshot as of ${formatFullDate(snapshot.asOfDate)} · ${settings.retirementPlan} Plan`;
+
+  document.getElementById('dash-banks').innerHTML = `
+    <div class="bank-row">
+      <div>
+        <span class="bank-dot" style="background:var(--amber);"></span>
+        <strong>Floating Holiday</strong>
+        <div class="text-muted" style="font-size:11.5px;margin-left:16px;">Used first before PTO · +24h every Sept 1 · Not paid out</div>
+      </div>
+      <div class="text-right num"><strong>${fmtH(snapshot.floatingHours)} hrs</strong><div class="text-muted" style="font-size:11.5px;">${(snapshot.floatingHours / 8).toFixed(1)} days</div></div>
+    </div>
+    <div class="bank-row">
+      <div>
+        <span class="bank-dot" style="background:var(--utsw-blue);"></span>
+        <strong>Current PTO Bank</strong>
+        <div class="text-muted" style="font-size:11.5px;margin-left:16px;">Capped at ${pol.maxCap} hrs (135%) · Accrues ${pol.monthlyAccrual.toFixed(2)}h/mo</div>
+      </div>
+      <div class="text-right num"><strong>${fmtH(snapshot.ptoHours)} hrs</strong><div class="text-muted" style="font-size:11.5px;">${(snapshot.ptoHours / 8).toFixed(1)} days</div></div>
+    </div>
+    <div class="bank-row">
+      <div>
+        <span class="bank-dot" style="background:var(--green);"></span>
+        <strong>Prior Vacation Bank</strong>
+        <div class="text-muted" style="font-size:11.5px;margin-left:16px;">Never expires · Used after PTO · Counts toward ${pol.separationCap}h payout</div>
+      </div>
+      <div class="text-right num"><strong>${fmtH(snapshot.priorVacationHours)} hrs</strong><div class="text-muted" style="font-size:11.5px;">${(snapshot.priorVacationHours / 8).toFixed(1)} days</div></div>
+    </div>
+    <div class="bank-row">
+      <div>
+        <span class="bank-dot" style="background:var(--purple);"></span>
+        <strong>Prior Sick Leave Bank</strong>
+        <div class="text-muted" style="font-size:11.5px;margin-left:16px;">Never expires · Medical safety net (${esc(settings.retirementPlan)}: not paid out)</div>
+      </div>
+      <div class="text-right num"><strong>${fmtH(snapshot.priorSickHours)} hrs</strong><div class="text-muted" style="font-size:11.5px;">${(snapshot.priorSickHours / 8).toFixed(1)} days</div></div>
+    </div>
+  `;
+
+  // 5. Upcoming Scheduled Leave List
+  const upcoming = (state.entries || [])
+    .filter((e) => e.date > snapshot.asOfDate && (ui.includePlanned || e.status === 'approved'))
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  const upEl = document.getElementById('dash-upcoming');
+  if (!upcoming.length) {
+    upEl.innerHTML = `<p class="text-muted" style="font-size:13px;">No upcoming leave scheduled after ${esc(formatShortDate(snapshot.asOfDate))}. Open the Vacation Strategist or Calendar to add trips.</p>`;
+  } else {
+    // Group consecutive days or show concise rows
+    const shown = upcoming.slice(0, 12);
+    upEl.innerHTML = `
+      <div class="stack" style="gap:7px;">
+        ${shown
+          .map(
+            (e) => `
+          <div class="bank-row" style="padding:6px 0;">
+            <div>
+              <strong>${esc(formatFullDate(e.date))}</strong>
+              ${e.label ? `<span class="text-muted" style="font-size:12px;margin-left:6px;">${esc(e.label)}</span>` : ''}
+            </div>
+            <div class="row" style="gap:6px;">
+              <span class="badge ${e.status === 'approved' ? 'badge-green' : 'badge-blue'}">${e.status === 'approved' ? 'Approved' : 'Planned'}</span>
+              <span class="num" style="font-size:12.5px;font-weight:700;">${e.hours}h</span>
+            </div>
+          </div>`
+          )
+          .join('')}
+        ${
+          upcoming.length > 12
+            ? `<div class="text-muted" style="font-size:12px;">+ ${upcoming.length - 12} more scheduled day(s) in Calendar</div>`
+            : ''
+        }
+      </div>`;
+  }
+
+  // 6. Month-by-Month Ledger Table (18 months)
+  const ledgerMonths = sim.months.slice(0, 19);
+  document.getElementById('dash-ledger-body').innerHTML = ledgerMonths
+    .map((m) => {
+      const isSep = m.monthKey.endsWith('-09');
+      const cls = [m.clipped ? 'row-clipped' : '', isSep ? 'row-fy-bump' : ''].filter(Boolean).join(' ');
+      return `
+        <tr class="${cls}">
+          <td>
+            <strong>${esc(m.label)}</strong>
+            ${isSep ? `<span class="badge badge-blue" style="margin-left:6px;font-size:10px;">${m.yos} YOS · +24h Flt</span>` : ''}
+          </td>
+          <td class="text-right num">${fmtH(m.startPto)}</td>
+          <td class="text-right num text-green">${m.actualAccrual > 0 ? '+' + fmtH(m.actualAccrual) : '0.00'}</td>
+          <td class="text-right num ${m.lostToCap > 0 ? 'text-red' : 'text-muted'}">${m.lostToCap > 0 ? '−' + fmtH(m.lostToCap) : '—'}</td>
+          <td class="text-right num ${m.floatingUsed > 0 ? 'text-amber' : 'text-muted'}">${m.floatingUsed > 0 ? '−' + fmtH(m.floatingUsed, 0) : '—'}</td>
+          <td class="text-right num ${m.ptoUsed > 0 ? '' : 'text-muted'}">${m.ptoUsed > 0 ? '−' + fmtH(m.ptoUsed, 0) : '—'}</td>
+          <td class="text-right num"><strong>${fmtH(m.endPto)}</strong></td>
+          <td class="text-right num text-muted">${m.cap}</td>
+          <td class="text-right num ${m.headroom < 15 ? 'text-red' : m.headroom < 40 ? 'text-amber' : 'text-green'}">${fmtH(m.headroom)}</td>
+        </tr>`;
+    })
+    .join('');
+
+  bindJumpButtons();
+}
+
+function renderTrajectoryChart(sim) {
+  const months = sim.months.slice(0, 18);
+  const wrap = document.getElementById('dash-chart');
+  if (!months.length) {
+    wrap.innerHTML = '';
+    return;
+  }
+
+  const W = 880;
+  const H = 260;
+  const padL = 46;
+  const padR = 20;
+  const padT = 22;
+  const padB = 34;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+
+  const maxCap = Math.max(...months.map((m) => m.cap), ...months.map((m) => m.endPto));
+  const yMax = Math.ceil((maxCap + 24) / 20) * 20;
+  const yMin = 0;
+
+  const xAt = (i) => padL + (months.length === 1 ? plotW / 2 : (i / (months.length - 1)) * plotW);
+  const yAt = (v) => padT + plotH - ((v - yMin) / (yMax - yMin)) * plotH;
+
+  // Grid lines
+  const yTicks = [0, 100, 200, 300, yMax].filter((v, idx, arr) => v <= yMax && arr.indexOf(v) === idx);
+  const gridSvg = yTicks
+    .map(
+      (t) => `
+      <line x1="${padL}" y1="${yAt(t)}" x2="${W - padR}" y2="${yAt(t)}" stroke="currentColor" stroke-opacity="0.09" />
+      <text x="${padL - 8}" y="${yAt(t) + 4}" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.55" class="num">${t}</text>`
+    )
+    .join('');
+
+  // Step path for 135% Cap line
+  let capPath = '';
+  months.forEach((m, i) => {
+    const x = xAt(i);
+    const y = yAt(m.cap);
+    if (i === 0) capPath += `M ${x} ${y}`;
+    else capPath += ` H ${x} V ${y}`;
+  });
+
+  // PTO line & area
+  const pts = months.map((m, i) => `${xAt(i).toFixed(1)},${yAt(m.endPto).toFixed(1)}`);
+  const linePath = `M ${pts.join(' L ')}`;
+  const areaPath = `${linePath} L ${xAt(months.length - 1).toFixed(1)},${yAt(0).toFixed(1)} L ${xAt(0).toFixed(1)},${yAt(0).toFixed(1)} Z`;
+
+  // Data nodes + X labels + hover targets
+  const nodesSvg = months
+    .map((m, i) => {
+      const cx = xAt(i);
+      const cy = yAt(m.endPto);
+      const showLabel = i % 2 === 0 || i === months.length - 1;
+      const shortLbl = m.label.replace(' 20', " '");
+      const dotColor = m.clipped ? 'var(--red)' : 'var(--utsw-blue)';
+      const r = m.clipped ? 5.5 : 4;
+      return `
+        ${m.clipped ? `<line x1="${cx}" y1="${yAt(m.cap)}" x2="${cx}" y2="${yAt(0)}" stroke="var(--red)" stroke-opacity="0.14" stroke-width="14" />` : ''}
+        <circle cx="${cx}" cy="${cy}" r="${r}" fill="${dotColor}" stroke="var(--surface)" stroke-width="2" />
+        ${showLabel ? `<text x="${cx}" y="${H - 10}" text-anchor="middle" font-size="10.5" fill="currentColor" fill-opacity="0.62">${esc(shortLbl)}</text>` : ''}
+        <rect class="chart-hit" data-midx="${i}" x="${cx - plotW / (months.length * 2)}" y="${padT}" width="${plotW / months.length}" height="${plotH}" fill="transparent" style="cursor:pointer;" />`;
+    })
+    .join('');
+
+  wrap.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" class="chart-svg" role="img" aria-label="18-Month PTO Balance Trajectory Chart">
+      <defs>
+        <linearGradient id="ptoAreaGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0077c8" stop-opacity="0.22" />
+          <stop offset="100%" stop-color="#0077c8" stop-opacity="0.01" />
+        </linearGradient>
+      </defs>
+      ${gridSvg}
+      <path d="${areaPath}" fill="url(#ptoAreaGrad)" />
+      <path d="${capPath}" fill="none" stroke="var(--amber)" stroke-width="2" stroke-dasharray="6 4" />
+      <path d="${linePath}" fill="none" stroke="var(--utsw-blue)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+      ${nodesSvg}
+    </svg>`;
+
+  const tip = document.getElementById('chart-tooltip');
+  function updateTip(idx) {
+    const m = months[idx];
+    if (!m) return;
+    tip.innerHTML = `
+      <div>
+        <strong>${esc(m.label)}</strong> (${m.yos} YOS · Cap ${m.cap}h) —
+        End PTO: <strong class="num">${fmtH(m.endPto)} hrs</strong> ·
+        Headroom: <strong class="num ${m.headroom < 15 ? 'text-red' : 'text-green'}">${fmtH(m.headroom)} hrs</strong>
+      </div>
+      <div class="num">
+        Accrued: <strong class="text-green">+${fmtH(m.actualAccrual)}h</strong>
+        ${m.lostToCap > 0 ? ` · <strong class="text-red">Lost to Cap: −${fmtH(m.lostToCap)}h</strong>` : ''}
+        ${m.ptoUsed + m.floatingUsed > 0 ? ` · Used: −${fmtH(m.ptoUsed + m.floatingUsed, 0)}h` : ''}
+      </div>`;
+  }
+
+  wrap.querySelectorAll('.chart-hit').forEach((rect) => {
+    const idx = Number(rect.dataset.midx);
+    rect.addEventListener('mouseenter', () => updateTip(idx));
+    rect.addEventListener('click', () => updateTip(idx));
+  });
+
+  // Pre-highlight first clipped month if any
+  const firstClipIdx = months.findIndex((m) => m.clipped);
+  if (firstClipIdx >= 0) updateTip(firstClipIdx);
+}
+
+// ── Tab 2: Vacation Strategist ──
+
+function renderStrategist() {
+  document.querySelectorAll('#strat-year-switcher .seg-btn').forEach((b) => {
+    b.classList.toggle('active', Number(b.dataset.year) === ui.stratYear);
+  });
+  document.querySelectorAll('#strat-cat-switcher .seg-btn').forEach((b) => {
+    b.classList.toggle('active', b.dataset.cat === ui.stratCat);
+  });
+
+  const year = ui.stratYear;
+  const opps = findHolidayBridgeOpportunities(state, year);
+  const filtered =
+    ui.stratCat === 'all'
+      ? opps
+      : opps.filter((o) => o.category === ui.stratCat || o.category === 'cap-rescue');
+
+  // Check total cap loss remaining in selected year
+  const simYear = runSimulation(state, { endISO: `${year}-12-31`, includePlanned: true });
+  const yearLost = simYear.capEvents
+    .filter((e) => e.date.startsWith(`${year}-`))
+    .reduce((s, e) => s + e.lostHours, 0);
+
+  const banner = document.getElementById('strat-summary-banner');
+  if (yearLost > 0.05) {
+    banner.innerHTML = `
+      <div class="alert-banner warning">
+        <div>
+          <div class="alert-title">${year} Cap Loss Forecast: <span class="num text-red">${fmtH(yearLost)} hrs</span> (~${Math.ceil(yearLost / 8)} PTO days)</div>
+          <div class="alert-desc">Click <strong>"Add to My Plan"</strong> on any holiday bridge below to immediately see how much cap loss it rescues.</div>
+        </div>
+      </div>`;
+  } else {
+    banner.innerHTML = `
+      <div class="alert-banner safe">
+        <div>
+          <div class="alert-title">✓ Zero PTO Hours Lost in ${year}!</div>
+          <div class="alert-desc">Your current approved + planned trips keep you comfortably below the 135% cap all year.</div>
+        </div>
+      </div>`;
+  }
+
+  const cardsEl = document.getElementById('strat-cards');
+  if (!filtered.length) {
+    cardsEl.innerHTML = `<div class="card"><p class="text-muted">No opportunities match this filter for ${year}.</p></div>`;
+    return;
+  }
+
+  cardsEl.innerHTML = filtered
+    .map((o) => {
+      const cardCls = [
+        'trip-card',
+        o.fullyScheduled ? 'scheduled' : '',
+        o.category === 'cap-rescue' ? 'cap-rescue' : '',
+      ]
+        .filter(Boolean)
+        .join(' ');
+      const holNames = o.holidaysIncluded.map((h) => h.shortName).join(' + ');
+      return `
+        <div class="${cardCls}">
+          <div class="row" style="justify-content:space-between;align-items:flex-start;">
+            <div>
+              <h3 class="trip-title">${esc(o.title)}</h3>
+              <div class="trip-dates">${esc(formatShortDate(o.spanStart))} – ${esc(formatShortDate(o.spanEnd))}, ${year}</div>
+            </div>
+            <span class="badge ${o.ratio >= 2.5 ? 'badge-green' : 'badge-blue'} num">${o.ratio.toFixed(1)}x</span>
+          </div>
+
+          <div class="trip-pills">
+            <span class="badge badge-purple num">${o.totalDaysOff} days off</span>
+            <span class="badge badge-blue num">${o.leaveDays} leave day${o.leaveDays > 1 ? 's' : ''} (${o.leaveHours}h)</span>
+            ${holNames ? `<span class="badge badge-amber">★ ${esc(holNames)}</span>` : ''}
+            ${o.capHoursSaved > 0.5 ? `<span class="badge badge-green num">Rescues ${fmtH(o.capHoursSaved, 1)}h from cap</span>` : ''}
+            ${o.startsInSep ? `<span class="badge badge-amber">Uses Sept 1 Floating!</span>` : ''}
+          </div>
+
+          <p class="trip-note">${esc(o.note)}</p>
+
+          <div class="text-muted" style="font-size:11.5px;">
+            Take off: <strong>${o.leaveWorkdays.map(formatShortDate).join(', ')}</strong>
+          </div>
+
+          <div class="row" style="margin-top:auto;padding-top:4px;">
+            ${
+              o.fullyScheduled
+                ? `<button class="btn btn-sm btn-danger strat-toggle" data-action="remove" data-dates="${o.leaveWorkdays.join(',')}" data-title="${esc(o.title)}">Remove from Plan</button>
+                   <span class="badge badge-green">✓ In Plan</span>`
+                : `<button class="btn btn-sm btn-primary strat-toggle" data-action="add" data-dates="${o.leaveWorkdays.join(',')}" data-title="${esc(o.title)}">+ Add to My Plan</button>`
+            }
+          </div>
+        </div>`;
+    })
+    .join('');
+
+  cardsEl.querySelectorAll('.strat-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const dates = btn.dataset.dates.split(',').filter(Boolean);
+      const title = btn.dataset.title;
+      const action = btn.dataset.action;
+      if (action === 'add') {
+        const existingSet = new Set(state.entries.map((e) => e.date));
+        for (const d of dates) {
+          if (!existingSet.has(d)) {
+            state.entries.push({ date: d, hours: HOURS_PER_DAY, status: 'planned', bank: 'auto', label: title });
+          }
+        }
+        showToast(`Added "${title}" (${dates.length} days) to plan`);
+      } else {
+        const removeSet = new Set(dates);
+        state.entries = state.entries.filter((e) => !(removeSet.has(e.date) && e.status === 'planned'));
+        showToast(`Removed planned days for "${title}"`);
+      }
+      saveState();
+      renderAll();
+    });
+  });
+}
+
+// ── Tab 3: Interactive Calendar ──
+
+function renderCalendar(sim) {
+  document.querySelectorAll('#cal-year-switcher .seg-btn').forEach((b) => {
+    b.classList.toggle('active', b.dataset.calyear === ui.calYearMode);
+  });
+
+  const monthsToShow = [];
+  if (ui.calYearMode === '2026-2027') {
+    monthsToShow.push([2026, 11], [2026, 12]);
+    for (let m = 1; m <= 12; m++) monthsToShow.push([2027, m]);
+  } else {
+    for (let m = 1; m <= 12; m++) monthsToShow.push([2028, m]);
+  }
+
+  const holidayMap = getHolidayMap(2026, 2029);
+  const entryMap = new Map((state.entries || []).map((e) => [e.date, e]));
+  const capDateSet = new Set((sim.capEvents || []).map((e) => e.date));
+  const monthSimMap = new Map(sim.months.map((m) => [m.monthKey, m]));
+  const snapDate = state.snapshot.asOfDate;
+
+  const gridEl = document.getElementById('cal-grid');
+  gridEl.innerHTML = monthsToShow
+    .map(([y, m]) => {
+      const firstISO = `${y}-${String(m).padStart(2, '0')}-01`;
+      const mk = `${y}-${String(m).padStart(2, '0')}`;
+      const mSim = monthSimMap.get(mk);
+      const firstDow = dayOfWeek(firstISO);
+      const daysInMonth = new Date(Date.UTC(y, m, 0)).getUTCDate();
+
+      let cells = '';
+      for (let i = 0; i < firstDow; i++) {
+        cells += `<div class="cal-cell empty"></div>`;
+      }
+      for (let d = 1; d <= daysInMonth; d++) {
+        const iso = `${mk}-${String(d).padStart(2, '0')}`;
+        const wknd = isWeekend(iso);
+        const hol = holidayMap.get(iso);
+        const ent = entryMap.get(iso);
+        const isCapDay = capDateSet.has(iso);
+        const isSnap = iso === snapDate;
+
+        const cls = ['cal-cell'];
+        if (wknd) cls.push('weekend');
+        else if (hol) cls.push('holiday');
+        else if (ent) cls.push(ent.status === 'approved' ? 'approved' : 'planned');
+        else cls.push('workday');
+        if (isSnap) cls.push('today');
+
+        const titleParts = [formatFullDate(iso)];
+        if (hol) titleParts.push(`UTSW Holiday: ${hol.name}`);
+        if (ent) titleParts.push(`${ent.status.toUpperCase()} (${ent.hours}h)${ent.label ? ' — ' + ent.label : ''}`);
+        if (isCapDay) titleParts.push('⚠️ PTO Cap Collision on 1st');
+
+        cells += `
+          <button type="button" class="${cls.join(' ')}" data-date="${iso}" title="${esc(titleParts.join(' · '))}" ${wknd || hol ? 'disabled' : ''}>
+            <span>${d}</span>
+            ${hol ? `<span class="cell-sub">★</span>` : ''}
+            ${ent && !hol ? `<span class="cell-sub">${ent.hours}h</span>` : ''}
+            ${isCapDay ? `<span class="dot-cap"></span>` : ''}
+          </button>`;
+      }
+
+      const endBadge = mSim
+        ? `<span class="badge ${mSim.clipped ? 'badge-red' : 'badge-blue'} num">${fmtH(mSim.endPto, 0)}/${mSim.cap}h</span>`
+        : '';
+
+      return `
+        <div class="cal-month">
+          <div class="cal-month-head">
+            <span class="cal-month-title">${esc(formatMonthYear(firstISO))}</span>
+            ${endBadge}
+          </div>
+          <div class="cal-weekdays"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+          <div class="cal-days">${cells}</div>
+        </div>`;
+    })
+    .join('');
+
+  // Tap-to-cycle workday: None -> Planned -> Approved -> None
+  gridEl.querySelectorAll('.cal-cell[data-date]:not([disabled])').forEach((cell) => {
+    cell.addEventListener('click', () => {
+      const iso = cell.dataset.date;
+      const idx = state.entries.findIndex((e) => e.date === iso);
+      if (idx === -1) {
+        state.entries.push({ date: iso, hours: HOURS_PER_DAY, status: 'planned', bank: 'auto', label: 'Planned' });
+        showToast(`${formatShortDate(iso)}: Added as Planned (8h)`);
+      } else if (state.entries[idx].status === 'planned') {
+        state.entries[idx].status = 'approved';
+        state.entries[idx].label = 'myTime Approved';
+        showToast(`${formatShortDate(iso)}: Marked Approved`);
+      } else {
+        state.entries.splice(idx, 1);
+        showToast(`${formatShortDate(iso)}: Removed`);
+      }
+      saveState();
+      renderAll();
+    });
+  });
+}
+
+// ── Tab 4: Retirement & Separation Optimizer ──
+
+function renderRetirement() {
+  const input = document.getElementById('ret-date');
+  const targetISO = input.value;
+  const out = document.getElementById('ret-output');
+
+  const plan = calculateRetirementPlan(state, targetISO);
+  if (!plan) {
+    out.innerHTML = `<p class="text-muted">Choose a hypothetical last day worked after your snapshot date (${esc(state.snapshot.asOfDate)}).</p>`;
+    return;
+  }
+
+  const m20 = plan.twentyYearMilestone;
+
+  out.innerHTML = `
+    <div class="stack">
+      <div class="grid-4">
+        <div class="card" style="background:var(--surface-subtle);">
+          <div class="kpi-label">Service &amp; Payout Cap</div>
+          <div class="kpi-value num">${plan.separationCap}<span class="kpi-unit">hrs max</span></div>
+          <div class="kpi-meta">${plan.yos} YOS on ${esc(formatShortDate(plan.targetLastDayISO))}</div>
+        </div>
+        <div class="card" style="background:var(--surface-subtle);">
+          <div class="kpi-label">Projected Eligible Pool</div>
+          <div class="kpi-value num">${fmtH(plan.payoutEligible)}<span class="kpi-unit">hrs</span></div>
+          <div class="kpi-meta">PTO ${fmtH(plan.endSnap.pto)} + Prior Vac ${fmtH(plan.endSnap.priorVac)}</div>
+        </div>
+        <div class="card" style="background:var(--surface-subtle);">
+          <div class="kpi-label">Lump-Sum Paid Out</div>
+          <div class="kpi-value num text-green">${fmtH(plan.lumpSumHours)}<span class="kpi-unit">hrs</span></div>
+          <div class="kpi-meta">Target PTO for exact cap: <strong>${fmtH(plan.targetPtoForExactCap)} hrs</strong></div>
+        </div>
+        <div class="card" style="background:var(--surface-subtle);">
+          <div class="kpi-label">Unpaid Excess at Risk</div>
+          <div class="kpi-value num ${plan.totalAtRiskHours > 0 ? 'text-amber' : 'text-green'}">${fmtH(plan.totalAtRiskHours)}<span class="kpi-unit">hrs</span></div>
+          <div class="kpi-meta">${fmtH(plan.excessOverCap)}h over cap + ${fmtH(plan.forfeitedFloating)}h floating</div>
+        </div>
+      </div>
+
+      ${
+        !m20.alreadyReached && m20.daysRemaining <= 450
+          ? `<div class="alert-banner safe">
+               <div>
+                 <div class="alert-title">💡 20-Year Service Milestone Is Close (${esc(formatFullDate(m20.dateISO))})</div>
+                 <div class="alert-desc">Reaching 20 years of service increases your separation payout cap by <strong>+48 hours</strong> (from 340 hrs to <strong>388 hrs</strong>), and raises your annual PTO accrual to 240 hrs/yr (324 hr cap).</div>
+               </div>
+             </div>`
+          : ''
+      }
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">Strategy A · Pre-Retirement PTO Glide Path</h3>
+          <p class="card-sub" style="margin-bottom:12px;">Schedule vacation before your last day so you absorb Floating Holidays and excess PTO while still actively accruing pay &amp; benefits.</p>
+          ${
+            plan.totalAtRiskHours <= 0.5
+              ? `<p class="text-green">✓ No excess hours to burn — you already land within your ${plan.separationCap}-hr separation cap.</p>`
+              : `<div class="stack" style="gap:8px;font-size:13.5px;">
+                   <div>Extra leave needed before ${esc(formatShortDate(plan.targetLastDayISO))}: <strong class="num">${plan.glide.workdaysNeeded} workdays (${plan.glide.hoursNeeded} hrs)</strong></div>
+                   <div>If taken continuously, start glide around: <strong>${esc(formatFullDate(plan.glide.suggestedStartISO))}</strong></div>
+                   <div>Projected ending balance: <strong class="num">${fmtH(plan.glide.projectedEndPto)}h PTO</strong> + <strong class="num">${fmtH(plan.endSnap.priorVac)}h Prior Vac</strong> → <strong class="text-green num">${fmtH(plan.glide.projectedEndPayout)}h Lump Sum</strong></div>
+                 </div>`
+          }
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Strategy B · Remain on Payroll (Terminal Leave)</h3>
+          <p class="card-sub" style="margin-bottom:12px;">Under UT System HOP 3.3.1 (requires departmental/HR approval), stay on payroll past your last physical day worked to burn excess hours. No new PTO accrues, but paid holidays are included.</p>
+          ${
+            plan.excessOverCap <= 0.5
+              ? `<p class="text-green">✓ No excess PTO above the ${plan.separationCap}-hr cap.</p>`
+              : `<div class="stack" style="gap:8px;font-size:13.5px;">
+                   <div>Last physical day worked: <strong>${esc(formatFullDate(plan.targetLastDayISO))}</strong></div>
+                   <div>Burn excess (${fmtH(plan.excessOverCap)}h = ${plan.terminal.workdaysBurned} workdays) → Official retirement date: <strong>${esc(formatFullDate(plan.terminal.officialRetirementDate))}</strong></div>
+                   <div>Bonus paid UTSW holidays captured on payroll: <strong>${plan.terminal.bonusPaidHolidays.length ? plan.terminal.bonusPaidHolidays.map((h) => h.shortName).join(', ') : 'None in window'}</strong></div>
+                   <div>Plus remaining lump-sum payout: <strong class="text-green num">${fmtH(plan.terminal.remainingLumpSumHours)} hrs</strong></div>
+                   <div class="text-muted" style="font-size:12px;">Remember to use your ${fmtH(plan.forfeitedFloating)}h Floating Holiday before your last physical day worked. Confirm UTSW HR approval for terminal leave &amp; optional UTSaver 403(b)/457(b) lump-sum deferral.</div>
+                 </div>`
+          }
+        </div>
+      </div>
+
+      <div class="card" style="background:var(--surface-subtle);font-size:13px;">
+        <strong>Prior Sick Leave Note (${esc(state.settings.retirementPlan)}):</strong>
+        Your <strong>${fmtH(plan.endSnap.priorSick)} hrs</strong> in the Prior Sick Leave Bank never expire while employed at UTSW.
+        ${
+          state.settings.retirementPlan === 'ORP'
+            ? 'Because you are in ORP, unused sick leave is not paid out in cash and does not convert to service credit — it serves purely as a protected medical/disability safety bank.'
+            : 'Under TRS, unused state sick leave may convert to TRS service credit (400 hrs = 1 year) upon retirement — verify exact eligibility with UTSW Benefits.'
+        }
+      </div>
+    </div>`;
+}
+
+// ── Tab 5: Snapshot Form & Snagit Importer ──
+
+function populateSnapshotForm() {
+  document.getElementById('inp-asof').value = state.snapshot.asOfDate;
+  document.getElementById('inp-floating').value = state.snapshot.floatingHours;
+  document.getElementById('inp-pto').value = state.snapshot.ptoHours;
+  document.getElementById('inp-prior-vac').value = state.snapshot.priorVacationHours;
+  document.getElementById('inp-prior-sick').value = state.snapshot.priorSickHours;
+  document.getElementById('inp-hire').value = state.settings.hireDate;
+  document.getElementById('inp-ret-plan').value = state.settings.retirementPlan || 'ORP';
+  document.getElementById('inp-float-roll').value = String(Boolean(state.settings.floatingRollover));
+  document.getElementById('ocr-start-year').value = state.snapshot.asOfDate.slice(0, 4);
+}
+
+function renderOcrReview(parsed) {
+  ui.ocrResult = parsed;
+  const rev = document.getElementById('ocr-review');
+  rev.style.display = 'block';
+
+  const balKeys = Object.keys(parsed.balances || {});
+  const entries = parsed.entries || [];
+
+  rev.innerHTML = `
+    <div class="card" style="background:var(--surface-subtle);">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Review Detected myTime Data</h3>
+          <p class="card-sub">
+            Found <strong>${entries.length}</strong> time-off date(s)${balKeys.length ? ` and <strong>${balKeys.length}</strong> balance value(s)` : ''}.
+            Verify checkboxes below before applying.
+          </p>
+        </div>
+      </div>
+
+      ${
+        balKeys.length
+          ? `<div style="margin-bottom:12px;font-size:13px;">
+               <strong>Detected Balances:</strong>
+               ${balKeys.map((k) => `<span class="badge badge-blue" style="margin-left:6px;">${esc(k)}: ${parsed.balances[k]}</span>`).join('')}
+               <label style="display:block;margin-top:6px;"><input type="checkbox" id="chk-apply-balances" checked /> Also update balances from scan</label>
+             </div>`
+          : ''
+      }
+
+      ${
+        entries.length
+          ? `<div class="detected-list">
+               ${entries
+                 .map(
+                   (e, i) => `
+                 <label class="detected-item">
+                   <div class="row" style="gap:8px;">
+                     <input type="checkbox" class="chk-ocr-entry" data-idx="${i}" ${e.date > state.snapshot.asOfDate ? 'checked' : ''} />
+                     <strong>${esc(formatFullDate(e.date))}</strong>
+                     <span class="badge ${e.status === 'approved' ? 'badge-green' : 'badge-blue'}">${esc(e.status)}</span>
+                     ${e.date <= state.snapshot.asOfDate ? '<span class="badge badge-amber">Past / Snapshot</span>' : ''}
+                   </div>
+                   <span class="num"><strong>${e.hours}h</strong></span>
+                 </label>`
+                 )
+                 .join('')}
+             </div>
+             <div class="row" style="margin-top:12px;">
+               <button type="button" class="btn btn-primary btn-sm" id="btn-ocr-merge">Merge Checked Dates</button>
+               <button type="button" class="btn btn-sm" id="btn-ocr-replace">Replace Future Approved Dates</button>
+               <button type="button" class="btn btn-sm" id="btn-ocr-cancel">Dismiss</button>
+             </div>`
+          : `<p class="text-amber" style="font-size:13px;">No [Approved] Time Off dates were automatically detected. For best results with Snagit, capture at 100% browser zoom, or paste the raw text / tap dates directly in the Calendar tab.</p>
+             <button type="button" class="btn btn-sm" id="btn-ocr-cancel">Dismiss</button>`
+      }
+
+      ${
+        parsed.rawText
+          ? `<details style="margin-top:10px;">
+               <summary style="font-size:12px;color:var(--text-muted);cursor:pointer;">Inspect raw OCR text (${parsed.stripCount || 1} section(s))</summary>
+               <pre style="font-size:11px;max-height:180px;overflow:auto;background:var(--surface);padding:8px;border-radius:8px;border:1px solid var(--border);white-space:pre-wrap;">${esc(parsed.rawText)}</pre>
+             </details>`
+          : ''
+      }
+    </div>`;
+
+  const applyDetected = (replaceFutureApproved) => {
+    const checked = Array.from(rev.querySelectorAll('.chk-ocr-entry:checked')).map(
+      (c) => entries[Number(c.dataset.idx)]
+    );
+
+    if (replaceFutureApproved) {
+      state.entries = state.entries.filter(
+        (e) => !(e.date > state.snapshot.asOfDate && e.status === 'approved')
+      );
+    }
+
+    const byDate = new Map(state.entries.map((e) => [e.date, e]));
+    for (const item of checked) {
+      byDate.set(item.date, {
+        date: item.date,
+        hours: item.hours,
+        status: item.status,
+        bank: 'auto',
+        label: item.label || 'myTime Approved',
+      });
+    }
+    state.entries = Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
+
+    const applyBal = document.getElementById('chk-apply-balances');
+    if (applyBal && applyBal.checked && parsed.balances) {
+      Object.assign(state.snapshot, parsed.balances);
+    }
+
+    saveState();
+    rev.style.display = 'none';
+    showToast(`Imported ${checked.length} date(s) from myTime!`);
+    switchTab('dashboard');
+  };
+
+  const btnMerge = document.getElementById('btn-ocr-merge');
+  const btnReplace = document.getElementById('btn-ocr-replace');
+  const btnCancel = document.getElementById('btn-ocr-cancel');
+  if (btnMerge) btnMerge.addEventListener('click', () => applyDetected(false));
+  if (btnReplace) btnReplace.addEventListener('click', () => applyDetected(true));
+  if (btnCancel) btnCancel.addEventListener('click', () => { rev.style.display = 'none'; });
+}
+
+// ── Navigation & Event Wiring ──
+
+function switchTab(tabName) {
+  ui.activeTab = tabName;
+  document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
+  const target = document.getElementById(`view-${tabName}`);
+  if (target) target.classList.add('active');
+
+  document.querySelectorAll('[data-tab]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.tab === tabName);
+  });
+
+  renderAll();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function bindJumpButtons() {
+  document.querySelectorAll('[data-jump]').forEach((btn) => {
+    btn.onclick = () => switchTab(btn.dataset.jump);
+  });
+}
+
+function initEvents() {
+  // Navigation tabs (desktop + mobile)
+  document.querySelectorAll('[data-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+  });
+
+  // Theme toggle
+  document.getElementById('btn-theme').addEventListener('click', () => {
+    const order = ['auto', 'light', 'dark'];
+    const next = order[(order.indexOf(state.settings.theme || 'auto') + 1) % order.length];
+    state.settings.theme = next;
+    saveState();
+    applyTheme();
+    showToast(`Theme: ${next.toUpperCase()}`);
+  });
+
+  // Top ICS button & Sync ICS button
+  const triggerIcs = () => {
+    if (!latestSim) renderAll();
+    downloadCapAlertsICS(latestSim);
+    showToast('Downloaded Apple Calendar Cap Alerts (.ics)');
+  };
+  document.getElementById('btn-ics-top').addEventListener('click', triggerIcs);
+  document.getElementById('btn-ics-sync').addEventListener('click', triggerIcs);
+
+  // Dashboard period switcher
+  document.querySelectorAll('#period-switcher .seg-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      ui.periodKey = btn.dataset.period;
+      renderDashboard(latestSim);
+    });
+  });
+
+  // Include Planned toggle
+  document.getElementById('toggle-include-planned').addEventListener('change', (e) => {
+    ui.includePlanned = e.target.checked;
+    renderAll();
+  });
+
+  // Print / PDF
+  document.getElementById('btn-print-dash').addEventListener('click', () => window.print());
+
+  // Strategist filters
+  document.querySelectorAll('#strat-year-switcher .seg-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      ui.stratYear = Number(btn.dataset.year);
+      renderStrategist();
+    });
+  });
+  document.querySelectorAll('#strat-cat-switcher .seg-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      ui.stratCat = btn.dataset.cat;
+      renderStrategist();
+    });
+  });
+
+  // Calendar year switcher & range form
+  document.querySelectorAll('#cal-year-switcher .seg-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      ui.calYearMode = btn.dataset.calyear;
+      renderCalendar(latestSim);
+    });
+  });
+
+  document.getElementById('form-add-range').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const s = document.getElementById('range-start').value;
+    const end = document.getElementById('range-end').value;
+    const status = document.getElementById('range-status').value;
+    const label = document.getElementById('range-label').value.trim() || (status === 'approved' ? 'myTime Approved' : 'Planned Trip');
+    if (!s || !end || end < s) {
+      showToast('End date must be on or after start date.');
+      return;
+    }
+    const hols = getHolidayMap(Number(s.slice(0, 4)), Number(end.slice(0, 4)) + 1);
+    const workdays = getWorkdaysInRange(s, end, hols);
+    if (!workdays.length) {
+      showToast('No non-holiday workdays in that range.');
+      return;
+    }
+    const byDate = new Map(state.entries.map((x) => [x.date, x]));
+    for (const d of workdays) {
+      byDate.set(d, { date: d, hours: HOURS_PER_DAY, status, bank: 'auto', label });
+    }
+    state.entries = Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
+    saveState();
+    renderAll();
+    showToast(`Added ${workdays.length} workday(s) (${workdays.length * 8} hrs)`);
+    e.target.reset();
+  });
+
+  document.getElementById('btn-clear-planned').addEventListener('click', () => {
+    const before = state.entries.length;
+    state.entries = state.entries.filter((e) => e.status === 'approved');
+    const removed = before - state.entries.length;
+    saveState();
+    renderAll();
+    showToast(removed ? `Cleared ${removed} planned day(s)` : 'No planned drafts to clear');
+  });
+
+  // Retirement inputs & presets
+  document.getElementById('ret-date').addEventListener('change', renderRetirement);
+  document.querySelectorAll('.ret-preset').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.getElementById('ret-date').value = btn.dataset.retdate;
+      renderRetirement();
+    });
+  });
+
+  // Snapshot balance form
+  document.getElementById('form-snapshot').addEventListener('submit', (e) => {
+    e.preventDefault();
+    state.snapshot = {
+      asOfDate: document.getElementById('inp-asof').value,
+      floatingHours: parseFloat(document.getElementById('inp-floating').value) || 0,
+      ptoHours: parseFloat(document.getElementById('inp-pto').value) || 0,
+      priorVacationHours: parseFloat(document.getElementById('inp-prior-vac').value) || 0,
+      priorSickHours: parseFloat(document.getElementById('inp-prior-sick').value) || 0,
+    };
+    state.settings.hireDate = document.getElementById('inp-hire').value;
+    state.settings.retirementPlan = document.getElementById('inp-ret-plan').value;
+    state.settings.floatingRollover = document.getElementById('inp-float-roll').value === 'true';
+    saveState();
+    renderAll();
+    showToast('Balances & settings saved!');
+    switchTab('dashboard');
+  });
+
+  document.getElementById('btn-reset-defaults').addEventListener('click', () => {
+    state = createDefaultState();
+    saveState();
+    populateSnapshotForm();
+    renderAll();
+    showToast('Reset to blank defaults');
+  });
+
+  // Snagit Screenshot Dropzone
+  const dz = document.getElementById('snagit-dropzone');
+  const fileInp = document.getElementById('snagit-file-input');
+  const handleImageFile = async (file) => {
+    if (!file || !file.type.startsWith('image/')) {
+      showToast('Please select a PNG or JPG screenshot.');
+      return;
+    }
+    const prog = document.getElementById('ocr-progress');
+    const bar = document.getElementById('ocr-bar');
+    const statusTxt = document.getElementById('ocr-status-text');
+    const pctTxt = document.getElementById('ocr-pct-text');
+    prog.classList.add('visible');
+
+    try {
+      const startYear = Number(document.getElementById('ocr-start-year').value) || 2026;
+      const result = await scanMyTimeScreenshot(file, {
+        startYear,
+        onProgress: (pct, msg) => {
+          bar.style.width = `${pct}%`;
+          statusTxt.textContent = msg;
+          pctTxt.textContent = `${pct}%`;
+        },
+      });
+      renderOcrReview(result);
+    } catch (err) {
+      statusTxt.textContent = `Error: ${err.message}`;
+      showToast(err.message);
+    }
+  };
+
+  dz.addEventListener('click', () => fileInp.click());
+  dz.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') fileInp.click();
+  });
+  fileInp.addEventListener('change', () => {
+    if (fileInp.files && fileInp.files[0]) handleImageFile(fileInp.files[0]);
+    fileInp.value = '';
+  });
+  dz.addEventListener('dragover', (e) => {
+    e.preventDefault();
+    dz.classList.add('dragover');
+  });
+  dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
+  dz.addEventListener('drop', (e) => {
+    e.preventDefault();
+    dz.classList.remove('dragover');
+    if (e.dataTransfer.files && e.dataTransfer.files[0]) handleImageFile(e.dataTransfer.files[0]);
+  });
+
+  // Paste text importer
+  document.getElementById('btn-parse-text').addEventListener('click', () => {
+    const raw = document.getElementById('paste-mytime-text').value;
+    if (!raw.trim()) {
+      showToast('Paste some text from myTime first.');
+      return;
+    }
+    const startYear = Number(document.getElementById('ocr-start-year').value) || 2026;
+    const parsed = parseMyTimeText(raw, { startYear });
+    renderOcrReview({ ...parsed, rawText: raw, stripCount: 1 });
+  });
+
+  // Copy AirDrop / iMessage Sync Link
+  document.getElementById('btn-copy-sync-link').addEventListener('click', async () => {
+    const url = buildSyncUrl(state);
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast('Sync link copied! AirDrop or iMessage it to another Apple device.');
+    } catch {
+      window.prompt('Copy this sync link to open on another Apple device:', url);
+    }
+  });
+
+  // JSON Export / Import (iCloud Drive)
+  document.getElementById('btn-export-json').addEventListener('click', () => {
+    exportStateJSON(state);
+    showToast('Exported JSON backup (save to iCloud Drive)');
+  });
+
+  const jsonInp = document.getElementById('json-file-input');
+  document.getElementById('btn-import-json').addEventListener('click', () => jsonInp.click());
+  jsonInp.addEventListener('change', async () => {
+    const f = jsonInp.files && jsonInp.files[0];
+    if (!f) return;
+    try {
+      const text = await f.text();
+      state = parseImportedJSON(text);
+      saveState();
+      populateSnapshotForm();
+      renderAll();
+      showToast('Imported backup successfully!');
+    } catch (err) {
+      showToast(err.message);
+    }
+    jsonInp.value = '';
+  });
+}
+
+// ── Service Worker Registration ──
+// ── Boot ──
+initEvents();
+populateSnapshotForm();
+renderAll();
+
+})();
+</script>
+</body>
+</html>
