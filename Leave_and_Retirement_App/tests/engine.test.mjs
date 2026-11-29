@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {initial,rules,simulate,interval,solve,validate} from '../worker/engine.mjs';
+const s=()=>structuredClone(initial),close=(a,b)=>assert.ok(Math.abs(a-b)<.001,`${a} != ${b}`);
+test('baseline is 498.59 eligible hours and 158.59 excess',()=>{const a=s();a.events=[];a.nextAccrual='2027-01-31';let x=simulate(a,'2026-12-01');close(x.total,498.59);close(x.excess,158.59)});
+test('floating holiday does not release PTO headroom',()=>{const a=s();let x=simulate(a,'2026-12-01');close(x.usedFloat,8);close(x.usedPto,0);close(x.earned,14.33);assert.ok(x.firstRisk);close(x.lost,4.3367)});
+test('at-cap accrual resumes only in a pay period after PTO use',()=>{const a=s();a.pto=302;a.floating=0;a.events=[{...a.events[0],date:'2026-12-10',hours:8}];let x=simulate(a,'2027-01-01');close(x.earned,0);close(x.pto,294);assert.ok(x.lost>0);x=simulate(a,'2027-02-01');close(x.earned,8);close(x.pto,302)});
+test('prior vacation cannot count against PTO-only cap',()=>{const a=s();a.pto=0;a.vacation=1000;a.events=[];let x=simulate(a,'2026-12-01');close(x.earned,18.6667)});
+test('approved netted and historical posted leave is not deducted twice',()=>{let a=s();a.reservationMode='net';a.nextAccrual='2027-01-31';a.events.push({...a.events[0],id:'past',date:'2026-11-06',status:'posted'});let x=simulate(a,'2027-01-01');close(x.total,498.59);close(x.usedFloat,0)});
+test('scenario interval excludes holidays and weekends',()=>{const a=s();assert.equal(interval(a,'2026-12-24','2026-12-28').length,2)});
+test('overlapping scenario replaces reservation on same day',()=>{const a=s();a.nextAccrual='2027-01-31';const x=simulate(a,'2026-12-01',[{...a.events[0],id:'new'}]);close(x.usedFloat+x.usedPto+x.usedVac,8)});
+test('PTO exhausted before prior vacation, sick remains untouched',()=>{const a=s();a.pto=3;a.floating=0;a.nextAccrual='2027-01-31';const x=simulate(a,'2026-12-01');close(x.usedPto,3);close(x.usedVac,5);close(a.sick,1325.52)});
+test('twentieth service anniversary increases payout to 388',()=>{const a=s();assert.equal(rules(a,'2030-08-31').payout,340);assert.equal(rules(a,'2030-09-01').payout,388);assert.equal(rules(a,'2030-09-01').annual,240)});
+test('solver reaches cap without overconsuming more than a quarter hour',()=>{const a=s();const x=solve(a,a.retirement);assert.equal(x.feasible,true);assert.ok(x.result.total<=x.result.cap+.001);assert.ok(x.result.cap-x.result.total<.251);assert.ok(x.events.every(e=>e.date>a.lastClinical));});
+test('final date accrual is explicit and conditional',()=>{const a=s();a.events=[];let x=simulate(a,'2026-11-30');close(x.earned,0);a.finalAccrual=true;assert.ok(simulate(a,'2026-11-30').earned>0)});
+test('invalid balances and impossible date fail validation',()=>{let a=s();assert.ok(validate(a));a.pto=-1;assert.ok(!validate(a));a=s();a.retirement='2027-02-31';assert.ok(!validate(a))});
